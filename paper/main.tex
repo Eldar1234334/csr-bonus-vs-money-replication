@@ -1,0 +1,370 @@
+% Manuscript prepared for the Journal of Behavioral and Experimental Economics.
+% Elsevier accepts any clear format at first submission ("Your Paper Your Way");
+% switch to elsarticle.cls only after acceptance.
+% Tables and numbers are \input from tables/, which run_all.R fills from output/, so every
+% number here is exactly what the replication package produces.
+% Citations marked "% not read in full" were checked for existence and bibliographic
+% data only; confirm the attributed claim against the paper before submission.
+
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{setspace}
+\usepackage{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{ntheorem}
+\theoremstyle{plain}
+\theorembodyfont{\itshape}
+\newtheorem{hyp}{Hypothesis}
+\newtheorem{res}{Result}
+\captionsetup{font=small,labelfont=bf}
+\graphicspath{{figures/}}
+\newcommand{\tabdir}{tables}
+\input{tables/numbers.tex}
+\onehalfspacing
+
+\title{Does a Bonus for Charity Motivate Like a Bonus in Pay?\\
+\large Evidence from a Real-Effort Experiment with Paid Leisure}
+\author{Eldar Dadon\thanks{Department of Economics, Ben-Gurion University of the Negev, P.O.B.~653, Beer-Sheva 84105, Israel. E-mail: Eldarda@post.bgu.ac.il. I thank Ro'i Zultan for helpful discussion and suggestions. The study was approved by the Ben-Gurion University of the Negev ethics committee. This research received no specific funding. The experiment was pre-registered at AsPredicted (\#125173, \url{https://aspredicted.org/62F_DPN}).}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Many firms engage in corporate social responsibility (CSR) by tying charitable donations to their employees' work. We ask whether a donation made for each unit of output motivates workers as much as the same amount added to their pay. We design a pre-registered laboratory experiment in which \rn{n_subjects} participants perform a slider task and can switch at any moment to leisure, which pays a fixed amount per second. After ten baseline periods, every completed slider is worth 50\% more. The additional amount is paid as a higher piece rate, credited to the worker in a separate account, or donated to a charity that the worker chose. All three bonuses raise output, and the pre-registered regressions do not distinguish among them. In exploratory comparisons of each subject's change in output, however, the typical subject responds less to the charity bonus than to the two monetary bonuses (rank test $p\rp{mw_out_MoneyCD}$), although the difference in means is smaller and only marginally significant. Point for point, the charity bonus raises output \rn{ratio_out} times as much as the monetary bonuses (90\% confidence interval \rn{ratio_out_lo} to \rn{ratio_out_hi})---and by less if moving to a second block raises effort by itself. Crediting the monetary bonus to a separate account makes no difference, so the gap is unlikely to result from the way the donation is presented.
+\end{abstract}
+
+\medskip
+\noindent\textbf{Keywords:} corporate social responsibility; prosocial incentives; charitable giving; real effort; leisure; mental accounting
+
+\noindent\textbf{JEL codes:} C91, D64, J33, M14, M52
+
+\bigskip
+\noindent\textbf{Highlights}
+\begin{itemize}\setlength\itemsep{0pt}
+  \item Lab experiment compares a per-unit charity bonus with an equal monetary bonus.
+  \item Subjects can leave the task at any time for paid leisure.
+  \item All bonuses raise output; the typical subject responds least to the charity bonus.
+  \item A point donated raises output by less than a point paid to the worker.
+  \item Paying the money bonus into a separate account changes nothing.
+\end{itemize}
+
+\newpage
+%=====================================================================
+\section{Introduction}
+%=====================================================================
+
+Firms spend large sums on corporate social responsibility (CSR). Some CSR programs tie donations directly to the employees' work: the firm gives a fixed amount to charity for every unit sold, every hour volunteered, or every target met. Such programs are costly, and a firm that pays for one could have used the same money to raise wages. In this paper, we ask whether a dollar donated to charity on the worker's behalf motivates the worker as much as a dollar added to the worker's pay.
+
+Standard theory gives a clear answer. A worker who cares about the charity can always donate part of her wage, so a dollar of pay is worth at least as much to her as a dollar of donation. Theories of warm-glow giving, motivated agents, and CSR \citep{andreoni1990,besley2005,benabou2006,benabou2010} allow for the opposite ranking: work that generates a donation may carry a \emph{meaning}---or a pleasure of giving---that a private payment lacks.
+
+Laboratory and online experiments establish that prosocial incentives raise effort compared to no incentive at all \citep[e.g.,][]{tonin2010,tonin2015,imas2014,koppel2014,charness2016,kajackaite2017,cassar2019}.\footnote{% not read in full: tonin2010, imas2014, koppel2014, kajackaite2017, cassar2019
+See \citet{cassarmeier2018} and \citet{besleyghatak2018} for reviews of non-monetary and prosocial incentives at work.}
+Whether they raise effort as much as money does is less clear, and the answer appears to depend on the size of the stake. \citet{charness2016} find that a donation outperforms an equally small direct payment but falls short of a larger one. \citet{imas2014} reports a similar reversal between low and high stakes. In the large online study of \citet{dellavigna2018}, a piece rate paid to a charity raises effort compared to no pay, but less than the same piece rate paid privately.
+
+We contribute to this literature with an experimental design that includes two features absent from the earlier comparisons. First, effort has an explicit and paid opportunity cost. Subjects work on a real-effort slider task \citep{gill2012} but can switch at any moment to a ``leisure mode'' that pays a fixed amount per second, as in \citet{corgnet2015} and \citet{ravid2021}. In many laboratory tasks, the only alternative to working is boredom, which makes almost any incentive appear effective \citep{corgnet2015}. With paid leisure, a bonus must beat a known outside option to change behavior.
+
+Second, we separate the \emph{destination} of the bonus from its \emph{presentation}. A donation is necessarily paid outside the wage, as a separate item. Research in psychology and economics shows that splitting an amount into separately described parts can change how people value it \citep{rottenstreich1997,bateman1997,vanboven2003,bernasconi2009}. A difference between a charity bonus and a higher piece rate may therefore reflect either who receives the money or the fact that it appears as a separate account. To distinguish between the two, we add a third treatment, in which the worker receives the monetary bonus but---like the donation---the bonus is credited to a separate account paid at the end of the experiment.
+
+The experiment starts with a baseline block of ten periods with a piece rate of 10 points per slider. In the following block of ten periods, every slider is worth 5 additional points (a 50\% increase). The additional 5 points are either added to the piece rate (MI, ``monetary incentive''), credited to a separate end-of-experiment account (UP, ``unpacked'' payment), or donated to the charity the subject chose at the start of the experiment (CD, ``charity donation''). The cost per slider to the firm is, therefore, identical in the three treatments. Comparing the treatments reveals how much a point given to charity is worth to the worker relative to a point paid to her.
+
+We report three main results. First, all three bonuses increase output compared to the baseline block. The pre-registered regressions, which pool all periods, detect no statistically significant difference among the bonuses. Second, in exploratory comparisons of each subject's change from the baseline block, the charity bonus raised output less than the two monetary bonuses: the median subject in CD added \rn{med_out_CD} sliders per period, compared to \rn{med_out_MI} in MI and \rn{med_out_UP} in UP. The difference is clear in rank-based tests and weaker in tests of means, because a minority of the CD subjects responded strongly. Measured by the mean, a point donated raised output \rn{ratio_out} times as much as a point paid, with a 90\% confidence interval that excludes one. Since the design has no group that stays at the baseline piece rate, this ratio is an upper bound if moving to a second block raises effort by itself. Third, crediting the monetary bonus to a separate account did not reduce effort compared to a higher piece rate. If anything, the point estimates go in the opposite direction. The gap between charity and money is, therefore, unlikely to be an artifact of how the donation was presented.
+
+Our results suggest that, at a substantial stake, a per-unit donation is a weaker motivator than the same expenditure on pay. This conclusion is in line with the high-stake findings of \citet{charness2016} and \citet{dellavigna2018}, and adds evidence from an environment in which effort has a priced alternative. The evidence has clear limits, which we state explicitly. The sample is modest (\rn{n_subjects} subjects), the differences between the treatments are not significant in the pre-registered parametric tests, and the comparison with the baseline block is within subjects and may include an order effect. Accordingly, we report all the pre-registered analyses first and label the other analyses as exploratory.
+
+The rest of the paper is organized as follows. Section~\ref{sec:lit} reviews the related literature. Section~\ref{sec:design} describes the experimental design and procedures. Section~\ref{sec:hyp} presents a simple framework and the hypotheses. Section~\ref{sec:results} reports the results, and Section~\ref{sec:discussion} concludes.
+
+%=====================================================================
+\section{Related literature}\label{sec:lit}
+%=====================================================================
+
+\paragraph{CSR and prosocial incentives at work.} A first strand of the literature studies whether CSR or the mission of a job raises workers' effort or lowers the wage they require. In field experiments in online labor markets, a CSR message lowers workers' reservation wages \citep{burbano2016}, and CSR can raise productivity \citep{hedblom2019}.% not read in full: burbano2016, hedblom2019
+\ CSR can also serve as a signal: in a laboratory labor market, managers use CSR to signal that they will help workers who suffer a negative shock, and workers (in that study, male workers) accept more job offers from managers who engage in CSR \citep{dadon2026}.
+\ In the laboratory, workers exert more effort when the principal donates to charity \citep{koppel2014,kajackaite2017}. In an incomplete-contract setting, \citet{dijk2017} find that agents follow the principal's requested effort---and both sides earn more---when the principal's profits go to charity.% not read in full: dijk2017
+\ A mission that matches the worker's own values can substitute for monetary incentives, though only up to a point \citep{carpenter2016,cassar2019}. \citet{fehrler2014} find that only about a third of the subjects are willing to pay for a job with their preferred mission, but those who do so work harder.% not read in full: carpenter2016, cassar2019, fehrler2014
+\ More generally, \citet{kosfeld2017} show that the meaning of a task interacts with financial incentives.% not read in full
+\ \citet{ravid2021}, who use a paid-leisure design close to ours, find that adding a public-service mission raises effort and attracts higher-ability workers in a firm that pays a high base wage and a low piece rate, but has no effect in a firm with high-powered pay.% not read in full
+
+The effect of CSR on effort is not always positive. In the gift-exchange experiment of \citet{briscese2021}, donating a share of the profits to charity raises workers' effort, but wages remain the most effective tool for attracting and motivating workers.% not read in full: briscese2021
+\ \citet{cassar2021} find that charitable incentives backfire when workers perceive them as a strategic tool for raising effort rather than as a reflection of the employer's preferences, and \citet{list2021} report that a CSR initiative led workers in a natural field experiment to shirk more in their primary duties, which the authors attribute to moral licensing.% not read in full: cassar2021, list2021
+
+\paragraph{Charity versus money.} Closest to our question are studies that pay the same per-unit amount either to the worker or to a charity. In \citet{tonin2015}, students who entered bibliographic records online over four sessions raised their productivity by about 13\% when their performance triggered a donation, regardless of whether the donation was a lump sum or tied to performance and regardless of its size. Among initially low-productivity workers, a 5p donation per entry raised output about as much as a 5p increase in the piece rate. \citet{charness2016} let subjects stay for an optional data-entry stage, paid either to themselves or to a charity of their choice. At 2 cents per entry, the charity condition produced far more work than direct pay, but at 8 cents, direct pay produced more (66.4 versus 49.6 entries). \citet{imas2014} reports that prosocial incentives outperform private ones when stakes are low but not when they are high.% not read in full
+\ In \citet{dellavigna2018}, nearly 10,000 online workers pressed alternating keys for ten minutes under eighteen incentive schemes. Paying 1 or 10 cents per 100 points to the Red Cross raised effort by about a quarter compared to no pay, but by less than a private piece rate of 1 cent per 100 points. \citet{cao2023} find that online workers set higher goals---and perform better---when reaching the goal triggers a donation rather than a private reward.% not read in full: cao2023
+
+A recurring finding in these studies is that effort under a donation hardly responds to the \emph{size} of the donation. In \citet{dellavigna2018}, raising the donation tenfold left effort almost unchanged (1,907 versus 1,918 points). \citet{dellavigna2022} find that workers exert effort for their employer, a charity, but are insensitive to the return of their work to the employer.% working-paper version read
+\ In a field experiment with online gig workers, \citet{reggiani2023} vary the share of the wage that goes to a donation and find no significant effect of the donation's size on the quantity of work. These patterns are consistent with warm glow rather than pure altruism \citep{andreoni1990}: the worker values the act of giving more than the amount given.
+
+Two further results relate to the stake. Small payments can perform worse than no payment \citep{gneezy2000}, and monetary incentives can crowd out effort that is motivated by social or image concerns \citep{heyman2004,ariely2009,gneezy2011}.% not read in full: gneezy2000, heyman2004, ariely2009, gneezy2011
+\ Taken together, these studies suggest that a charity bonus can beat a small private payment but is unlikely to match a substantial one. Our bonus is substantial: 50\% of the base piece rate.
+
+\paragraph{Partitioned payments and unpacking.} A donation tied to output is, by construction, a separate item: it is reported apart from the wage and enters a different ``mental account'' \citep{heath1996,thaler1999}.% not read in full: heath1996, thaler1999
+\ Separating an amount into parts can change how people value it. Support theory shows that describing an event in more detail raises its judged probability \citep{rottenstreich1997}, and \citet{vanboven2003} find that unpacking a description makes evaluative judgments more extreme. In economics, \citet{bateman1997} find that the separately elicited values of the parts of a good exceed the value of the whole, and \citet{bernasconi2009} show that people contribute more to a public good when it is split into two pools with the same marginal return. Partitioned prices also change consumers' responses \citep{morwitz1998}.% not read in full
+\ If unpacking makes a bonus loom larger, a donation may outperform a raise for reasons unrelated to charity. If a separate account is less salient than the wage, it may underperform. Our UP treatment isolates this channel.
+
+\paragraph{Real effort with paid leisure.} The slider task \citep{gill2012} is widely used, but output in this task responds weakly to incentives when subjects have nothing else to do \citep{araujo2016}.% not read in full
+\ \citet{corgnet2015} show that giving subjects a real alternative to working restores the response of effort to incentives. We follow \citet{ravid2021} and pay for leisure time explicitly. Paying for leisure turns the decision to work into a choice between two priced activities, and allows us to measure effort on the extensive margin (time spent working) as well as the intensive margin (output per second worked).
+
+%=====================================================================
+\section{Experimental design and procedures}\label{sec:design}
+%=====================================================================
+
+\subsection{Task and payoffs}
+
+The experiment included two practice periods followed by twenty paid periods, organized in two blocks of ten periods each. In each period, subjects saw 48 sliders for 90 seconds and earned points for each slider they positioned exactly at the midpoint \citep{gill2012}. At any time, subjects could press a button at the bottom of the screen to switch to ``leisure mode'' and back. In leisure mode, subjects could not work but earned 1.5 points per second. A subject who rested for a whole period thus earned 135 points, which corresponds to 13.5 sliders at the baseline piece rate. For comparison, the average subject completed \rn{out_base_mean} sliders per period in the baseline block. Paying for leisure makes the opportunity cost of work explicit and known, and makes the time spent working a direct measure of the willingness to work \citep{corgnet2015,ravid2021}.
+
+\subsection{Treatments}
+
+In the first block, all subjects earned 10 points per slider (the baseline). At the start of the second block, each subject learned which of three bonus schemes applied to her for the next ten periods. Under every scheme, each completed slider generated 5 additional points, a 50\% increase in the value of a slider:
+\begin{itemize}
+  \item \textbf{MI (monetary incentive):} the piece rate rose to 15 points per slider.
+  \item \textbf{UP (unpacked payment):} the piece rate remained 10 points, and 5 points per slider were credited to a separate account that was added to the subject's earnings at the end of the experiment.
+  \item \textbf{CD (charity donation):} the piece rate remained 10 points, and 5 points per slider were donated to the charity the subject chose at the start of the experiment.
+\end{itemize}
+At the beginning of the session, before receiving any information about the treatments, each subject chose a favorite charity from a list of four Israeli organizations: ALAM (support for youth at risk), Educating for Excellence (equal opportunities for children from the periphery), Animals (animal welfare), and Ofanim (children from low-income families). Subjects only knew that this choice might be relevant later in the experiment. We assigned the treatments at random within each session, with equal numbers of subjects in each treatment, and subjects were not informed about the other treatments. The leisure rate (1.5 points per second) was the same in both blocks. Since subjects remained in the same bonus scheme for all ten periods of the second block, and the leisure rate did not change, the design compares three ways of spending the same 5 points per slider.
+
+\subsection{Procedures}
+
+We ran the experiment at the Experimental Economics Laboratory of Ben-Gurion University of the Negev in March 2023, in \rw{n_sessions} sessions with \rn{session_min} to \rn{session_max} subjects each. Subjects were students from across the university, recruited using hroot \citep{bock2014}, and no subject participated more than once. The experiment was programmed in z-Tree \citep{fischbacher2007}. We distributed a printed version of the experimental instructions and read them aloud (see Appendix~\ref{app:instructions} for a translation). Subjects could then ask questions privately. The rules of the second block appeared on the screen at the start of that block. Points were converted at a rate of 100 points = 1.5 ILS, all periods were paid, and subjects received an additional show-up fee of 20 ILS. Earnings ranged from \rn{earn_min} to \rn{earn_max} ILS, with a mean of \rn{earn_mean} ILS (about 19 USD). We made the donations after the experiment, and subjects could ask for a copy of the receipts. The subjects in this sample generated \rn{donations_ils} ILS in donations.\footnote{
+    Together with the excluded first pilot session (47 ILS), we transferred 408 ILS to the four charities; receipts are on file. The amount transferred for the analyzed sessions (361 ILS) is 5 ILS below the amount recorded by the experimental software, due to rounding when the per-subject amounts were converted to shekels.
+}
+
+We pre-registered the design, hypotheses, outcome variables, and analysis at AsPredicted (\#125173) on 15 March 2023, after the two pilot sessions and before the eight main sessions (19--26 March 2023). We collected data from \rn{n_subjects} subjects (\rn{n_per_group} per treatment); because of budget and time constraints, data collection ended below the pre-registered target of 180. As stated in the pre-registration, we exclude the first pilot session (9 March, 15 subjects, run with different parameters) and include the second pilot session (14 March, 6 subjects, run with the final parameters). Table~\ref{tab:balance} shows that the three treatment groups are balanced in gender, age, charity choice, and behavior in the baseline block.
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Sample and balance across treatment groups}\label{tab:balance}
+\small
+\input{\tabdir/table1_balance.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Baseline values are subject means over periods 1--10, before treatments were revealed. $p$-values: $\chi^2$ test for the female share, Fisher's exact test for charity choice, Kruskal--Wallis tests otherwise. Overall: \rn{pct_female}\% female, mean age \rn{age_mean} (SD \rn{age_sd}).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Outcome variables}
+
+Following the pre-registration, we analyze three outcomes per subject and period: \emph{working time}, which is 90 seconds minus the seconds spent in leisure mode; \emph{output}, which is the number of sliders completed; and \emph{output per working second}, which is output divided by working time. Working time captures the extensive margin of effort---the choice to work rather than rest. Subjects used leisure mode in \rn{pct_periods_leisure}\% of the subject-periods and did not work at all in \rn{pct_zero_work}\%. As pre-registered, output per working second is set to zero in periods without work. Since this definition mixes the decision not to work into a measure of how hard subjects worked, we also report intensity computed only over the periods in which subjects worked (Section~\ref{sec:margins}).
+
+%=====================================================================
+\section{Framework and hypotheses}\label{sec:hyp}
+%=====================================================================
+
+Consider a subject who chooses, in each period, how long to work, $t\in[0,90]$, and how hard. Her output is $y$, and her payoff in points is $(10+b)\,y + 1.5\,(90-t)$ net of the cost of effort, where $b$ is the bonus per slider as she values it. Under MI and UP, the bonus is paid to her, so $b=5$. Under CD, the bonus is paid to the charity. If she values a point given to her charity at $\alpha$ points to herself, then $b=5\alpha$. The weight $\alpha$ summarizes everything that makes a donation valuable to the worker: altruism toward the beneficiaries of the charity, the warm glow of giving \citep{andreoni1990}, and the meaning that a cause adds to the task \citep{benabou2006,cassarmeier2018}. A purely self-interested subject has $\alpha=0$ and treats CD like the baseline. A subject for whom working for a cause is worth more than private pay has $\alpha>1$.
+
+The framework yields three predictions that do not depend on the shape of the cost of effort. First, if subjects value only the money, MI and UP have the same effect, and CD has none. Second, if $0<\alpha<1$, CD raises effort, but by less than MI and UP; if $\alpha>1$, CD raises effort by more. Third, if presenting the bonus in a separate account matters---through mental accounting or salience---UP differs from MI. Since a donation is necessarily presented as a separate account, UP is the relevant comparison for isolating the value of giving from the way it is presented. Over a range in which effort responds roughly in proportion to the bonus, the ratio of the effect of CD to the effect of a monetary bonus estimates $\alpha$.
+
+We pre-registered two non-directional hypotheses:
+
+\begin{hyp}\label{hyp:time}
+Working time differs between CD and the two monetary treatments (MI and UP).
+\end{hyp}
+
+\begin{hyp}\label{hyp:ratio}
+Output per working second differs between CD and the two monetary treatments (MI and UP).
+\end{hyp}
+
+\noindent The pre-registered analysis is an OLS regression of each outcome on treatment indicators (baseline, MI, UP, CD) and the period, with standard errors clustered on subjects. We report this analysis first (Section~\ref{sec:prereg}), together with a test of CD against the average of MI and UP, which is the comparison that the hypotheses describe. Section~\ref{sec:subject} adds analyses that we did not pre-register: comparisons of each subject's change from the baseline block, total output as an outcome, and regressions that condition on baseline behavior.
+
+%=====================================================================
+\section{Results}\label{sec:results}
+%=====================================================================
+
+We start with an overview of behavior over the periods. We proceed to the pre-registered analysis of Hypotheses~\ref{hyp:time} and~\ref{hyp:ratio}, and then to the exploratory analysis of subject-level changes. Finally, we estimate the value of a donated point, separate the extensive and intensive margins of effort, and test whether the presentation of the bonus matters.
+
+\subsection{Overview}
+
+Figure~\ref{fig:periods} depicts the mean working time and output per period. In the baseline block, working time fell from \rn{wt_base_p1} seconds in the first period to \rn{wt_base_p8} seconds by the eighth period, as subjects learned that leisure paid a sure 135 points per period. Working time jumped when the bonus was introduced and stayed above its end-of-baseline level throughout the second block in all three groups. From the third period of the second block onward, the CD group worked the least of the three groups in \rw{cd_lowest_periods} of the \rw{n_late_periods} remaining periods. Output follows the same pattern. In the second block, subjects in MI, UP, and CD worked on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per period and completed \rn{out_b2_MI}, \rn{out_b2_UP}, and \rn{out_b2_CD} sliders, compared to \rn{wt_b1} seconds and \rn{out_b1} sliders in the baseline block.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_effort_by_period.pdf}
+\caption{Working time (panel a) and sliders completed (panel b) per period, by treatment group. Periods 1--10: baseline (10 points per slider for all). Periods 11--20: 5 extra points per slider, paid as a higher piece rate (MI), into a separate account (UP), or to charity (CD). Each point is a mean over \rn{n_per_group} subjects.}\label{fig:periods}
+\end{figure}
+
+\subsection{Pre-registered analysis}\label{sec:prereg}
+
+Table~\ref{tab:prereg} presents the pre-registered regressions. Compared to the baseline block, MI and UP raised working time by \rn{prereg_wt_MI} and \rn{prereg_wt_UP} seconds per period ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and CD by \rn{prereg_wt_CD} seconds ($p\rp{prereg_wt_CD}$). All three bonuses raised output and output per working second ($p<0.01$). The point estimates rank CD below MI and UP for every outcome. However, none of the differences between the bonus treatments is statistically significant (bottom panel): neither the pairwise comparisons (all $p\geq\rn{prereg_pair_pmin}$) nor the comparison of CD with the average of the two monetary treatments ($p\geq\rn{prereg_pool_pmin}$). Thus, the pre-registered analysis does not support Hypotheses~\ref{hyp:time} and~\ref{hyp:ratio}.
+
+\begin{res}\label{res:prereg}
+All three bonuses raise output compared to the baseline block. In the pre-registered regressions, the differences among the three bonuses are not statistically significant.
+\end{res}
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Pre-registered regressions: effects of the bonus treatments relative to the baseline block}\label{tab:prereg}
+\small
+\input{\tabdir/table3_preregistered.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} OLS on all 20 paid periods; the omitted category is the baseline block (periods 1--10). Standard errors clustered on subjects in parentheses (small-sample adjustment as in Stata; $t$ distribution with 116 degrees of freedom). The bottom panel reports $p$-values of Wald tests of equality between treatment coefficients; the last row tests the CD coefficient against the average of the MI and UP coefficients. $^{*}p<0.1$, $^{**}p<0.05$, $^{***}p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+A pooled regression has little power to detect differences among the bonuses in our data, for two reasons. First, working time is censored. In \rn{pct_full_time_b2}\% of the subject-periods in the second block, subjects worked the full 90 seconds, so a bonus can only raise the working time of subjects who were resting. Second, the changes are highly skewed: a minority of the subjects increased their working time by a minute or more, while most subjects changed it little (Figure~\ref{fig:changes}). With \rn{n_per_group} subjects per group, a two-sample test has 80\% power to detect only a difference of \rn{mde_seconds} seconds in the change in working time (\rn{mde_d} standard deviations), which is larger than any difference we observe. We therefore turn to comparisons of each subject's change between the blocks, which use the within-subject structure of the design and do not rely on normality.
+
+\subsection{Subject-level changes (exploratory)}\label{sec:subject}
+
+For each subject, we compute the change in mean working time and in mean output from the baseline block to the bonus block. Figure~\ref{fig:changes} plots these changes, and Table~\ref{tab:subject} summarizes them. MI and UP are statistically indistinguishable throughout (Section~\ref{sec:unpack}), and the pre-registered hypotheses compare CD with the two monetary treatments together. Our main exploratory comparison therefore pools MI and UP against CD. We report the pairwise comparisons alongside.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_subject_changes.pdf}
+\caption{Change from the baseline block to the bonus block, per subject: working time (panel a) and sliders completed per period (panel b). Each dot is one subject (\rn{n_per_group} per group); horizontal bars mark group medians.}\label{fig:changes}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Subject-level changes from the baseline block to the bonus block}\label{tab:subject}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{\tabdir/table4_subject_level.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} One observation per subject: mean over periods 11--20 minus mean over periods 1--10. Stars on mean changes: Wilcoxon signed-rank test against zero ($^{*}p<0.1$, $^{**}p<0.05$, $^{***}p<0.01$). ``Share up'' is the share of subjects whose mean increased. Between-group tests: ``Rank'' is the Mann--Whitney test; ``Perm.'' is a permutation test of the difference in means (20,000 draws); ``Share up'' is Fisher's exact test of the share who increased. With Holm's correction for the three pairwise comparisons, the Mann--Whitney $p$-values for output are \rn{holm_out_MICD} (MI vs CD) and \rn{holm_out_UPCD} (UP vs CD).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\paragraph{Output.} Output rose in all three groups, but least under the charity bonus: the median increase was \rn{med_out_CD} sliders per period in CD, compared to \rn{med_out_MI} in MI and \rn{med_out_UP} in UP. A rank test rejects equality between CD and the two monetary treatments ($p\rp{mw_out_MoneyCD}$), and so does the Kruskal--Wallis test across the three groups ($p\rp{kw_out}$). In the pairwise comparisons, CD raised output less than MI ($p\rp{mw_out_MICD}$) and less than UP ($p\rp{mw_out_UPCD}$), and both comparisons remain significant after Holm's correction. Nearly all subjects in the monetary treatments produced more in the bonus block (\rn{pct_up_out_MI}\% in MI and \rn{pct_up_out_UP}\% in UP), compared to \rn{pct_up_out_CD}\% in CD (Fisher $p\rp{fisher_out_MoneyCD}$ for CD against MI and UP together). The difference in means is smaller: \rn{cd_d_out} additional sliders per period in CD compared to \rn{money_d_out} in MI and UP together (permutation $p\rp{perm_out_MoneyCD}$), because a minority of the CD subjects increased their output strongly. Regressions that control for baseline output, or include subject fixed effects, confirm these observations: the pooled monetary bonus raised output by \rn{did_out_pool_b} sliders per period more than the charity bonus ($p\rp{did_out_pool}$; Table~\ref{tab:robust}).
+
+\paragraph{Working time.} Turning to working time, both monetary bonuses raised it significantly (Wilcoxon $p\rp{wilcox_wt_MIUP_max}$), and most subjects worked longer: \rn{pct_up_wt_MI}\% under MI and \rn{pct_up_wt_UP}\% under UP. Under the charity bonus, the mean change of \rn{mean_wt_CD} seconds is driven by a small number of subjects who increased their working time substantially. The median change is \rw{med_wt_CD}, the increase is not significant ($p\rp{wilcox_wt_CD}$), and \rn{pct_up_wt_CD}\% of the subjects increased their working time. The rank test of CD against the two monetary treatments is significant ($p\rp{mw_wt_MoneyCD}$), but the difference in means is not (permutation $p\rp{perm_wt_MoneyCD}$).
+
+Part of the difference in the share of subjects who worked longer is mechanical. A subject who never rested in the baseline block cannot increase her working time, and by chance, there were more such subjects in CD (\rn{n_norest_CD}) than in MI (\rn{n_norest_MI}) and UP (\rn{n_norest_UP}; Fisher $p\rp{norest}$). Among the subjects who did rest in the baseline block, \rn{rest_pct_up_wt_CD}\% worked longer under the charity bonus, compared to \rn{rest_pct_up_wt_MI}\% under each monetary bonus (Fisher $p\rp{rest_fi_wt_MoneyCD}$; Appendix Table~\ref{tab:A2}). The gap in output is not mechanical in the same way. Subjects who never rested in the baseline block could still produce more, and those in CD raised their output by \rn{norest_out_CD} sliders per period, compared to \rn{norest_out_MI} in MI and \rn{norest_out_UP} in UP.
+
+\begin{res}\label{res:subject}
+At the level of the individual subject, the charity bonus raises output less than the monetary bonuses. The difference is clear for the typical subject---in rank-based tests and in the share of subjects who produced more---and weaker in tests of means.
+\end{res}
+
+\subsection{How much is a donated point worth?}\label{sec:ratio}
+
+In the framework of Section~\ref{sec:hyp}, the ratio of the response to CD to the response to a monetary bonus measures the weight $\alpha$ that subjects place on a point donated relative to a point paid. On average, output rose by \rn{cd_d_out} sliders per period under CD and by \rn{money_d_out} under MI and UP, a ratio of \rn{ratio_out}, with a 90\% bootstrap confidence interval from \rn{ratio_out_lo} to \rn{ratio_out_hi}. For working time, the ratio is \rn{ratio_wt}.
+
+These changes from the baseline block mix the effect of each bonus with anything else that changed between the blocks, such as the novelty of a new block or a reminder that effort is rewarded. Since we randomized the treatments, such a block effect---call it $\delta$---is the same in expectation in all three groups and cancels out in the differences between them. For this reason, we base our conclusions on those differences. The block effect does not cancel out in the ratio. If $\delta\geq 0$, so that the start of a second block by itself does not lower effort, the ratio of the bonus effects net of $\delta$ is smaller than the ratio we report, which is then an upper bound on $\alpha$. Under this assumption, a point donated to a chosen charity motivated at most \rn{ratio_out} times as much as a point paid to the worker, and the confidence interval excludes equal effectiveness.
+
+\subsection{Extensive and intensive margins}\label{sec:margins}
+
+Output per working second, as pre-registered, rose in all groups, and the differences among the treatments are small. The rank test of CD against the two monetary treatments is significant ($p\rp{mw_owt_MoneyCD}$). However, this measure is zero in the \rn{pct_zero_work}\% of the subject-periods in which subjects did not work, so it partly reflects the decision to rest. Computed only over the periods in which subjects worked, intensity rose significantly under the charity bonus (difference-in-differences $p\rp{int_did_CD}$), and the monetary bonuses did not raise it further (difference from CD: $p\rp{int_did_pool}$ for MI and UP together; rank test on subject-level changes $p\rp{int_mw_MoneyCD}$). The gap between charity and money therefore results from the extensive margin---the decision to work rather than rest---and not from how intensely subjects worked once they did.
+
+\subsection{Unpacking the monetary bonus}\label{sec:unpack}
+
+Our aim in the UP treatment is to test whether presenting a bonus as a separate account, as a donation necessarily is, changes effort by itself. We find no evidence that it does. UP and MI are statistically indistinguishable in every specification: in the pre-registered regressions ($p\geq\rn{prereg_MIUP_pmin}$), in the subject-level tests (Mann--Whitney $p\rp{mw_wt_MIUP}$ for working time and $p\rp{mw_out_MIUP}$ for output), and in the robustness regressions below ($p\geq\rn{robust_MIUP_pmin}$). If anything, the point estimates for working time are higher under UP than under MI. Thus, separating the bonus from the wage neither dampens nor inflates its effect. UP does not reproduce every feature of the donation, which also differs in who receives it and in how it is described. Nonetheless, the result makes the separate presentation of the donation an unlikely source of the gap between charity and money.
+
+\begin{res}\label{res:unpack}
+Crediting the monetary bonus to a separate account (UP) has the same effect as raising the piece rate (MI).
+\end{res}
+
+\subsection{Robustness}
+
+Table~\ref{tab:robust} presents two further specifications. Columns (1)--(3) use only the bonus block and control for each subject's mean in the baseline block, with CD as the omitted group. Columns (4)--(6) estimate difference-in-differences regressions on both blocks with subject and period fixed effects, again relative to CD. Both specifications reproduce the pattern of Table~\ref{tab:subject}. The coefficients on MI and UP are positive for every outcome, the UP--CD difference in output is marginally significant ($p\rp{b2_out_UPCD}$ and $p\rp{did_out_UPCD}$), and the MI--CD differences are positive but imprecise. Pooling MI and UP, the difference from CD in output is marginally significant in both specifications ($p\rp{b2_out_pool}$ and $p\rp{did_out_pool}$). Appendix Table~\ref{tab:A1} reports a specification with treatment-by-period interactions, which shows that working time fell within the baseline block and stayed flat within the bonus block in all three groups. Appendix Table~\ref{tab:A2} repeats the subject-level comparison for the subjects who used leisure at least once in the baseline block.
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Robustness: bonus-block regressions with baseline controls, and difference-in-differences}\label{tab:robust}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{\tabdir/table5_robustness.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Columns (1)--(3): OLS on periods 11--20 with the subject's baseline-block mean of the outcome as a control. Columns (4)--(6): OLS on periods 1--20 with subject and within-block period fixed effects; ``Bonus block (CD)'' is the change from baseline in the CD group, and the MI and UP rows are differences from that change. $^{\dagger}$From separate regressions of the same specification in which MI and UP share one indicator. Standard errors clustered on subjects in parentheses. $^{*}p<0.1$, $^{**}p<0.05$, $^{***}p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+%=====================================================================
+\section{Conclusion}\label{sec:discussion}
+%=====================================================================
+
+The literature on CSR establishes that tying a donation to workers' performance raises their effort \citep{tonin2015,koppel2014,kajackaite2017,cassar2019}. This paper focuses on the price of this effect. We compare three ways in which an employer can spend the same 5 points per unit of output: raising the piece rate, paying the money into a separate account, or donating it to a charity that the worker chose. All three raised output in a task in which effort had a paid alternative. The charity bonus, however, raised output by less than the monetary bonuses for the typical worker. A point donated motivated at most \rn{ratio_out} times as much as a point paid, provided that the start of the second block did not by itself lower effort. Paying the monetary bonus into a separate account made no difference, which makes the separate presentation of the donation an unlikely source of the gap.
+
+Our experimental results are in line with the view that the motivating power of prosocial incentives relative to money depends on the stakes. \citet{charness2016} and \citet{imas2014} find that donations can outperform small private payments but not larger ones, and \citet{dellavigna2018} find that charity piece rates fall short of an equal private piece rate. Our bonus was large---50\% of the base piece rate---and at this size, money dominated. A firm that substitutes donations for pay raises should, therefore, not expect a one-for-one effect on effort. Our results do not speak to other benefits of CSR, such as recruitment, the selection of motivated workers, retention, or reputation \citep{burbano2016,fehrler2014,cassarmeier2018,dadon2026}.
+
+Would a smaller donation have been a better deal for the firm? The evidence reviewed in Section~\ref{sec:lit} shows that effort under a donation hardly responds to the size of the donation \citep{tonin2015,dellavigna2018,dellavigna2022,reggiani2023}, and donors respond to the existence of a matching grant but not to its rate \citep{karlan2007}.% not read in full: karlan2007
+\ If workers derive a warm glow from the act of giving rather than from the amount given, a donation of 1 point per slider may generate much of the response that we observe for a donation of 5 points, at a fifth of the cost. In that case, a small donation would raise effort at a lower cost than a monetary bonus, even though an equal-sized donation does not. This reasoning suggests that the relevant comparison for the firm is not between a donation and an equal monetary bonus, but between a small donation and the monetary bonus that buys the same increase in effort. We did not vary the size of the donation, so our experiment cannot test this conjecture. Two caveats apply. First, part of the response to the charity bonus in our experiment may reflect the move to a new block rather than the donation itself. Second, the insensitivity to size has limits: very small rewards can backfire \citep{gneezy2000}, and workers may read a token donation as a strategic tool, which reduces effort \citep{cassar2021}. Future work that varies the size of the donation while holding the monetary bonus fixed is required to establish whether a small donation is indeed the cheaper tool.
+
+The design has several limitations. First, the comparison with the baseline block is within subjects and always follows it. The increase relative to the baseline thus mixes the effect of the bonus with any effect of a new block. The comparisons among the bonus treatments, which are randomized, are not affected, and the ratio in Section~\ref{sec:ratio} is an upper bound only if the block effect is not negative. Second, the sample is modest, and the study is underpowered for the moderate differences we observe in mean working time. The pre-registered tests do not reject equality among the bonuses, and our evidence of a gap rests on analyses that we did not pre-register. Third, working time is censored at 90 seconds, which limits how much any bonus could raise it and, by chance, limited it more in the charity group. Finally, subjects chose the charity from a short list, and their attachment to it may be weaker than an employee's attachment to a cause that her firm supports. Further research with a larger sample, a control group that continues at the baseline piece rate, and smaller bonuses is needed to understand whether the ranking of charity and money reverses at low stakes, as earlier studies suggest.
+
+\bigskip
+\noindent\textbf{Data availability.} The data and R code are submitted with the paper as a replication package and will be deposited in a public repository upon publication. The replication package reproduces every table, figure and statistic in this paper from the raw z-Tree output.
+
+\noindent\textbf{Declaration of competing interest.} None.
+
+\noindent\textbf{Declaration of generative AI and AI-assisted technologies in the writing process.} During the preparation of this work the author used Claude (Anthropic) to assist with language editing, literature search, drafting of revised text, and translation of the statistical analysis from Stata to R. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the publication.
+
+\newpage
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\newpage
+\appendix
+\setcounter{table}{0}
+\renewcommand{\thetable}{A\arabic{table}}
+\section{Additional tables}
+
+\begin{table}[h]
+\centering
+\begin{threeparttable}
+\caption{Dynamics within blocks: treatment-by-period interactions}\label{tab:A1}
+\small
+\input{\tabdir/tableA1_draft_interaction_spec.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} OLS of working time and output per working second on treatment indicators, the within-block period and their interactions, all 20 periods; standard errors clustered by subject. The period coefficient is the trend within the baseline block; the interactions are the differences in trend within the bonus block. The treatment main effects are evaluated at period 0 and are therefore not the average effects of the treatments; Table~\ref{tab:prereg} reports those.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[h]
+\centering
+\begin{threeparttable}
+\caption{Subject-level changes among subjects who used leisure in the baseline block}\label{tab:A2}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{\tabdir/tableA2_rested_subjects.tex}
+\begin{tablenotes}\footnotesize
+\item \textit{Notes:} Subjects who spent at least one second in leisure mode in periods 1--10, and who could therefore increase their working time in the bonus block. Changes and tests as in Table~\ref{tab:subject}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\clearpage
+\section{Experimental instructions (translated from Hebrew)}\label{app:instructions}
+
+\textit{Thank you for coming to participate in the experiment! Please read these instructions carefully.}
+
+This experiment consists of two parts, each part consisting of 10 periods. Your payment will be your total profits from all the periods in the experiment.
+
+At the beginning of the experiment, each participant will choose his favorite charity organization from a list that will appear on the screen. This decision might be relevant to some of the participants later in the experiment. The organizations among which you can choose are:
+\begin{itemize}
+  \item ALAM -- an organization that aids teenagers at risk and in distress.
+  \item Educating for Excellence -- reducing social gaps by creating equal opportunities for children and youth from the periphery.
+  \item Animals -- education for a moral attitude toward animals and increasing awareness of their suffering.
+  \item Ofanim -- for the promotion of children and youth from disadvantaged families.
+\end{itemize}
+All money designated for donations will be donated to the organizations immediately after the experiment. At the end of the experiment, you may ask for a copy of the donation receipt to be sent by e-mail.
+
+\paragraph{The task.} In each period, each participant will perform a simple task for 90 seconds. 48 bars with sliders will be displayed on the screen. The position of the slider on the bar ranges from 0 (leftmost point) to 100 (rightmost point). The goal is to move the slider with the mouse exactly to the middle point (i.e., to 50). Any slider that is placed exactly in the middle of the bar will earn the participant points, as will be explained during the experiment. During the period, the participant will be able to choose between continuing to work on the bars and switching to rest (leisure). The switch from work to leisure and back is made by pressing the leisure/work button at the bottom of the screen. Every second in leisure mode earns the participant 1.5 points. At the end of the task stage, a screen will show the number of sliders completed (the output), the time at rest in seconds, and the profit in the period.
+
+\paragraph{The profit in the period.} The profit in each period will be the number of completed sliders times the value of a slider, plus the profit from rest. In some parts of the experiment, additional profits may be created; these will be explained during the experiment.
+
+\paragraph{Practice.} Before the experiment starts, all participants will take part in a short training session in which they perform two periods of the slider task. This part is only for familiarization with the task and does not affect payment.
+
+\paragraph{End of the experiment.} After the experiment is over, you will be asked to fill out a short questionnaire. This questionnaire, like your decisions during the experiment, is anonymous. Please wait in your seat until we call you for payment.
+
+\paragraph{On-screen instructions at the start of part 2.} At the start of the second block, each subject saw only the screen for his or her own treatment (translated from the z-Tree program):
+\begin{itemize}
+  \item \emph{All treatments:} ``The second part of the experiment will now begin and will last 10 periods. In the previous part, each completed slider earned you 10 points.''
+  \item \emph{MI:} ``In this part, each completed slider will earn you 15 points.''
+  \item \emph{UP:} ``In this part, each completed slider will earn you 10 points. In addition, at the end of the experiment, for each completed slider a bonus of 5 points will be allocated to an account that will be added to your payment.''
+  \item \emph{CD:} ``In this part, each completed slider will earn you 10 points. In addition, at the end of the experiment, for each completed slider a donation of 5 points will be made to the organization you chose.''
+\end{itemize}
+After each period of the second block, the feedback screen also showed, in UP, the bonus accumulated in the separate account in that period and in total so far, and, in CD, the amount accumulated for the organization in that period and in total so far. The final screen showed the total bonus to be added to the subject's earnings (UP) or the total to be donated to the organization (CD), and the final payment in ILS.
+
+\end{document}

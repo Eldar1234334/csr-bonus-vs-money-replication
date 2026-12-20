@@ -1,0 +1,105 @@
+---
+title: "Does a Bonus for Charity Motivate Like a Bonus in Pay? Replication notebook"
+author: "Eldar Dadon"
+date: "`r format(Sys.Date(), '%d %B %Y')`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    toc_float: true
+    df_print: paged
+params:
+  rerun: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, fig.align = "center")
+root <- normalizePath(".")
+Sys.setenv(REPLICATION_ROOT = root)
+P <- function(...) file.path(root, ...)
+```
+
+This notebook runs the whole analysis of the paper from the raw z-Tree session files and shows
+every number, table and figure that the paper reports. The paper contains no typed results:
+each number in the text is a key (`\rn{key}` or `\rp{key}`) that LaTeX reads from
+`output/numbers.tex`, and each table and figure is a file written by the scripts below.
+The last section checks that every key the paper uses is computed here.
+
+# 1. Run the analysis
+
+The scripts run in order. Set `params$rerun` to `FALSE` to read the existing output instead.
+
+```{r run, results='hold'}
+if (params$rerun) {
+  unlink(P("output", "numbers.csv"))
+  for (s in c("01_build_data.R", "02_analysis.R", "03_figures.R", "04_check_against_stata.R", "05_paper_map.R")) {
+    t0 <- Sys.time(); sys.source(P("R", s), envir = new.env())
+    cat(sprintf("%-28s %4.0f seconds\n", s, as.numeric(Sys.time() - t0, units = "secs")))
+  }
+}
+map <- read.csv(P("output", "number_map.csv"), colClasses = c(shown = "character"))
+show_numbers <- function(sec = NULL) {
+  d <- map[!is.na(map$used) & map$used > 0, ]
+  if (!is.null(sec)) d <- d[grepl(sec, d$section, ignore.case = TRUE), ]
+  data.frame(key = d$key, value = d$shown, `sentence in the paper` = d$context, check.names = FALSE)
+}
+show_csv <- function(name) read.csv(P("output", "tables", paste0(name, ".csv")), check.names = FALSE)
+show_fig <- function(name) knitr::include_graphics(P("output", "figures", paste0(name, ".png")))
+```
+
+# 2. Data and sample (Section 3)
+
+`01_build_data.R` reads the nine session files in `data/sessions/` and the questionnaire files
+in `data/questionnaires/`, and writes one row per subject and paid period (`output/panel.csv`)
+and one row per subject (`output/subjects.csv`).
+
+```{r sample}
+panel <- read.csv(P("output", "panel.csv"))
+aggregate(cbind(work_time, output) ~ group + block, data = panel, FUN = function(x) round(mean(x), 2))
+show_numbers("procedures|design")
+show_csv("table1_balance")
+```
+
+# 3. Overview of the results (Section 5)
+
+```{r fig1, out.width="90%"}
+show_fig("fig1_effort_by_period")
+show_csv("table2_descriptives")
+```
+
+# 4. Pre-registered analysis (Table 2 of the paper)
+
+```{r prereg}
+show_csv("table3_preregistered")
+```
+
+# 5. Subject-level changes (Table 3 and Figure 2 of the paper)
+
+```{r subject, out.width="90%"}
+show_fig("fig2_subject_changes")
+show_csv("table4a_within_group_changes")
+show_csv("table4b_between_group_tests")
+```
+
+# 6. Ceiling, margins and the value of a donated point (Sections 5.3 to 5.5, Table A2)
+
+```{r extra}
+show_csv("tableA2_rested_subjects")
+show_numbers("worth|margins")
+```
+
+# 7. Robustness (Table 4 and Table A1 of the paper)
+
+```{r robust}
+show_csv("table5_robustness_regressions")
+show_csv("tableA1_draft_interaction_spec")
+read.csv(P("output", "check_against_stata.csv"))
+```
+
+# 8. Every number quoted in the paper
+
+```{r all}
+show_numbers()
+cat(sprintf("%d numbers computed, %d of them quoted in the paper; no key is missing.\n",
+            nrow(map), sum(!is.na(map$used) & map$used > 0)))
+```

@@ -1,63 +1,199 @@
 "key","shown","script","used","section","context"
-"age_mean","24.7","02_analysis.R",1,"Procedures","s exact test for charity choice, Kruskal--Wallis tests otherwise. Overall: \rn{pct_female}\% female, mean age \rn{age_mean} (SD \rn{age_sd})."
-"age_sd","4.0","02_analysis.R",1,"Procedures","harity choice, Kruskal--Wallis tests otherwise. Overall: \rn{pct_female}\% female, mean age \rn{age_mean} (SD \rn{age_sd})."
-"cd_d_out","2.25","02_analysis.R",2,"Output.; How much is a donated point worth?","CD (Fisher $p\rp{fisher_out_MoneyCD}$ for CD against MI and UP together). The difference in means is smaller: \rn{cd_d_out} additional sliders per period in CD compared to"
-"cd_lowest_periods","7","02_analysis.R",1,"Overview","roups. From the third period of the second block onward, the CD group worked the least of the three groups in \rw{cd_lowest_periods} of the \rw{n_late_periods} remaining p"
-"did_out_pool_b","1.28","02_analysis.R",1,"Output.","put, or include subject fixed effects, confirm these observations: the pooled monetary bonus raised output by \rn{did_out_pool_b} sliders per period more than the charity "
+"max_rest_raw","91.3","01_build_data.R",1,"Outcome variables","nd precision, and in \rn{n_rest_capped} subject-periods the recorded leisure time exceeds 90 seconds by up to \rn{max_rest_raw} seconds in total. We round leisure time to "
+"n_age_missing","1","01_build_data.R",0,"(not quoted in the text)",NA
+"n_rest_capped","56","01_build_data.R",1,"Outcome variables","    z-Tree records leisure time with sub-second precision, and in \rn{n_rest_capped} subject-periods the recorded leisure time "
+"age_mean","24.9","02_analysis.R",1,"Procedures","subjects who never used leisure, Kruskal--Wallis tests otherwise. Overall: \rn{pct_female}\% female, mean age \rn{age_mean} (SD \rn{age_sd}; one subject typed an age of 2,"
+"age_sd","3.4","02_analysis.R",1,"Procedures"," used leisure, Kruskal--Wallis tests otherwise. Overall: \rn{pct_female}\% female, mean age \rn{age_mean} (SD \rn{age_sd}; one subject typed an age of 2, which we treat as"
+"b2_out_pool_b","1.22","02_analysis.R",0,"(not quoted in the text)",NA
+"b2_out_pool_hi","2.52","02_analysis.R",0,"(not quoted in the text)",NA
+"b2_out_pool_lo","-0.07","02_analysis.R",0,"(not quoted in the text)",NA
+"b2_owt_pool_b","0.010","02_analysis.R",0,"(not quoted in the text)",NA
+"b2_owt_pool_hi","0.025","02_analysis.R",0,"(not quoted in the text)",NA
+"b2_owt_pool_lo","-0.005","02_analysis.R",0,"(not quoted in the text)",NA
+"b2_wt_pool_b","6.1","02_analysis.R",0,"(not quoted in the text)",NA
+"b2_wt_pool_hi","13.9","02_analysis.R",0,"(not quoted in the text)",NA
+"b2_wt_pool_lo","-1.7","02_analysis.R",0,"(not quoted in the text)",NA
+"b2s_out_pool_b","1.23","02_analysis.R",1,"Robustness","positive for every outcome. For output, the difference between the two monetary treatments together and CD is \rn{b2s_out_pool_b} sliders per period in the baseline-adjust"
+"b2s_out_pool_hi","2.45","02_analysis.R",1,"Robustness","the baseline-adjusted regression ($p\rp{b2s_out_pool}$; 95\% confidence interval from \rn{b2s_out_pool_lo} to \rn{b2s_out_pool_hi}) and \rn{dids_out_pool_b} sliders in the"
+"b2s_out_pool_lo","0.01","02_analysis.R",1,"Robustness","} sliders per period in the baseline-adjusted regression ($p\rp{b2s_out_pool}$; 95\% confidence interval from \rn{b2s_out_pool_lo} to \rn{b2s_out_pool_hi}) and \rn{dids_ou"
+"b2s_owt_pool_b","0.010","02_analysis.R",0,"(not quoted in the text)",NA
+"b2s_owt_pool_hi","0.024","02_analysis.R",0,"(not quoted in the text)",NA
+"b2s_owt_pool_lo","-0.004","02_analysis.R",0,"(not quoted in the text)",NA
+"b2s_wt_pool_b","6.1","02_analysis.R",0,"(not quoted in the text)",NA
+"b2s_wt_pool_hi","13.5","02_analysis.R",0,"(not quoted in the text)",NA
+"b2s_wt_pool_lo","-1.2","02_analysis.R",0,"(not quoted in the text)",NA
+"base_out_CD","9.6","02_analysis.R",0,"(not quoted in the text)",NA
+"base_out_MI","10.2","02_analysis.R",1,"Procedures","them is statistically significant, but some are not negligible: in the baseline block, the MI group completed \rn{base_out_MI} sliders per period and the UP group \rn{base"
+"base_out_UP","8.7","02_analysis.R",1,"Procedures","egligible: in the baseline block, the MI group completed \rn{base_out_MI} sliders per period and the UP group \rn{base_out_UP}, and the number of subjects who never used l"
+"base_wt_CD","67.5","02_analysis.R",0,"(not quoted in the text)",NA
+"base_wt_MI","68.5","02_analysis.R",0,"(not quoted in the text)",NA
+"base_wt_UP","65.3","02_analysis.R",0,"(not quoted in the text)",NA
+"cd_d_out","2.25","02_analysis.R",2,"Output.; Relative magnitude of the observed output changes","The difference in means is less clear. Output rose on average by \rn{cd_d_out} sliders per period in CD and by \rn{money_d_out"
+"cd_lowest_periods","7","02_analysis.R",1,"Overview","groups. From the third period of the bonus block onward, the CD group worked the least of the three groups in \rw{cd_lowest_periods} of the \rw{n_late_periods} remaining p"
+"cd_sliders_b2","4639","02_analysis.R",1,"Procedures","    The subjects in CD completed \rn{cd_sliders_b2} sliders in the bonus block, which correspo"
+"ceiling_inter_b","0.35","02_analysis.R",0,"(not quoted in the text)",NA
+"dec_rate_CD","1.24","02_analysis.R",1,"Working time and production rate","ime and \rn{dec_rate_Money} with the production rate. In CD, the corresponding parts are \rn{dec_time_CD} and \rn{dec_rate_CD} of \rn{dec_total_CD} sliders. Of the gap of "
+"dec_rate_Gap","0.30","02_analysis.R",1,"Working time and production rate","ders between money and charity, \rn{dec_time_Gap} (\rn{dec_time_share}\%) is associated with working time and \rn{dec_rate_Gap} (\rn{dec_rate_share}\%) with the production"
+"dec_rate_Money","1.55","02_analysis.R",1,"Working time and production rate","ec_time_Money} of the \rn{dec_total_Money} additional sliders per period are associated with working time and \rn{dec_rate_Money} with the production rate. In CD, the corr"
+"dec_rate_share","24","02_analysis.R",1,"Working time and production rate","and charity, \rn{dec_time_Gap} (\rn{dec_time_share}\%) is associated with working time and \rn{dec_rate_Gap} (\rn{dec_rate_share}\%) with the production rate. This is an a"
+"dec_time_CD","1.01","02_analysis.R",1,"Working time and production rate","ciated with working time and \rn{dec_rate_Money} with the production rate. In CD, the corresponding parts are \rn{dec_time_CD} and \rn{dec_rate_CD} of \rn{dec_total_CD} sl"
+"dec_time_Gap","0.98","02_analysis.R",1,"Working time and production rate","ec_rate_CD} of \rn{dec_total_CD} sliders. Of the gap of \rn{dec_total_Gap} sliders between money and charity, \rn{dec_time_Gap} (\rn{dec_time_share}\%) is associated with "
+"dec_time_Money","1.98","02_analysis.R",1,"Working time and production rate","In the monetary treatments, \rn{dec_time_Money} of the \rn{dec_total_Money} additional sl"
+"dec_time_share","76","02_analysis.R",1,"Working time and production rate","dec_total_CD} sliders. Of the gap of \rn{dec_total_Gap} sliders between money and charity, \rn{dec_time_Gap} (\rn{dec_time_share}\%) is associated with working time and \r"
+"dec_total_CD","2.25","02_analysis.R",1,"Working time and production rate","_Money} with the production rate. In CD, the corresponding parts are \rn{dec_time_CD} and \rn{dec_rate_CD} of \rn{dec_total_CD} sliders. Of the gap of \rn{dec_total_Gap} s"
+"dec_total_Gap","1.28","02_analysis.R",1,"Working time and production rate","the corresponding parts are \rn{dec_time_CD} and \rn{dec_rate_CD} of \rn{dec_total_CD} sliders. Of the gap of \rn{dec_total_Gap} sliders between money and charity, \rn{dec"
+"dec_total_Money","3.53","02_analysis.R",1,"Working time and production rate","In the monetary treatments, \rn{dec_time_Money} of the \rn{dec_total_Money} additional sliders per period are associ"
+"did_out_pool_b","1.28","02_analysis.R",0,"(not quoted in the text)",NA
+"did_out_pool_hi","2.70","02_analysis.R",0,"(not quoted in the text)",NA
+"did_out_pool_lo","-0.14","02_analysis.R",0,"(not quoted in the text)",NA
 "did_owt_pool_b","0.011","02_analysis.R",0,"(not quoted in the text)",NA
-"did_wt_pool_b","6.44","02_analysis.R",0,"(not quoted in the text)",NA
-"donations_ils","366","02_analysis.R",1,"Procedures","fter the experiment, and subjects could ask for a copy of the receipts. The subjects in this sample generated \rn{donations_ils} ILS in donations.\footnote{"
-"earn_max","97","02_analysis.R",1,"Procedures","s were paid, and subjects received an additional show-up fee of 20 ILS. Earnings ranged from \rn{earn_min} to \rn{earn_max} ILS, with a mean of \rn{earn_mean} ILS (about 1"
-"earn_mean","68","02_analysis.R",1,"Procedures"," an additional show-up fee of 20 ILS. Earnings ranged from \rn{earn_min} to \rn{earn_max} ILS, with a mean of \rn{earn_mean} ILS (about 19 USD). We made the donations afte"
-"earn_min","45","02_analysis.R",1,"Procedures","5 ILS, all periods were paid, and subjects received an additional show-up fee of 20 ILS. Earnings ranged from \rn{earn_min} to \rn{earn_max} ILS, with a mean of \rn{earn_m"
-"holm_out_MICD","0.047","02_analysis.R",1,"Subject-level changes (exploratory)","eased. With Holm's correction for the three pairwise comparisons, the Mann--Whitney $p$-values for output are \rn{holm_out_MICD} (MI vs CD) and \rn{holm_out_UPCD} (UP vs C"
+"did_owt_pool_hi","0.027","02_analysis.R",0,"(not quoted in the text)",NA
+"did_owt_pool_lo","-0.006","02_analysis.R",0,"(not quoted in the text)",NA
+"did_wt_pool_b","6.4","02_analysis.R",0,"(not quoted in the text)",NA
+"did_wt_pool_hi","16.0","02_analysis.R",0,"(not quoted in the text)",NA
+"did_wt_pool_lo","-3.1","02_analysis.R",0,"(not quoted in the text)",NA
+"dids_out_pool_b","1.28","02_analysis.R",1,"Robustness","ession ($p\rp{b2s_out_pool}$; 95\% confidence interval from \rn{b2s_out_pool_lo} to \rn{b2s_out_pool_hi}) and \rn{dids_out_pool_b} sliders in the difference-in-differences"
+"dids_out_pool_hi","2.62","02_analysis.R",1,"Robustness","_b} sliders in the difference-in-differences regression ($p\rp{dids_out_pool}$; from \rn{dids_out_pool_lo} to \rn{dids_out_pool_hi}). Without the session controls, the est"
+"dids_out_pool_lo","-0.06","02_analysis.R",1,"Robustness","i}) and \rn{dids_out_pool_b} sliders in the difference-in-differences regression ($p\rp{dids_out_pool}$; from \rn{dids_out_pool_lo} to \rn{dids_out_pool_hi}). Without the "
+"dids_owt_pool_b","0.011","02_analysis.R",0,"(not quoted in the text)",NA
+"dids_owt_pool_hi","0.026","02_analysis.R",0,"(not quoted in the text)",NA
+"dids_owt_pool_lo","-0.005","02_analysis.R",0,"(not quoted in the text)",NA
+"dids_wt_pool_b","6.4","02_analysis.R",0,"(not quoted in the text)",NA
+"dids_wt_pool_hi","15.5","02_analysis.R",0,"(not quoted in the text)",NA
+"dids_wt_pool_lo","-2.6","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_MICD","0.82","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_MICD_hi","2.30","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_MICD_lo","-0.66","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_MIUP","-0.92","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_MIUP_hi","0.66","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_MIUP_lo","-2.50","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_MoneyCD","1.28","02_analysis.R",3,"Abstract; Introduction; Output.","probability of a larger increase than a subject under the charity contract. The difference in mean changes is \rn{dm_out_MoneyCD} sliders per period, with a 95\% confidenc"
+"dm_out_MoneyCD_hi","2.65","02_analysis.R",2,"Abstract; Output.","ges is \rn{dm_out_MoneyCD} sliders per period, with a 95\% confidence interval from \rn{dm_out_MoneyCD_lo} to \rn{dm_out_MoneyCD_hi}. Most of this gap is associated with t"
+"dm_out_MoneyCD_lo","-0.10","02_analysis.R",2,"Abstract; Output.","he difference in mean changes is \rn{dm_out_MoneyCD} sliders per period, with a 95\% confidence interval from \rn{dm_out_MoneyCD_lo} to \rn{dm_out_MoneyCD_hi}. Most of thi"
+"dm_out_UPCD","1.74","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_UPCD_hi","3.46","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_out_UPCD_lo","0.02","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MICD","0.007","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MICD_hi","0.024","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MICD_lo","-0.010","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MIUP","-0.008","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MIUP_hi","0.010","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MIUP_lo","-0.025","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MoneyCD","0.011","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MoneyCD_hi","0.026","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_MoneyCD_lo","-0.005","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_UPCD","0.014","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_UPCD_hi","0.034","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_owt_UPCD_lo","-0.005","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_MICD","3.7","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_MICD_hi","13.8","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_MICD_lo","-6.4","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_MIUP","-5.5","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_MIUP_hi","5.6","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_MIUP_lo","-16.6","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_MoneyCD","6.4","02_analysis.R",1,"Working time.","ank-sum $p\rp{mw_wt_MoneyCD}$; probability of superiority \rn{ps_wt_MoneyCD}\%), but the difference in means, \rn{dm_wt_MoneyCD} seconds, is imprecise (95\% confidence int"
+"dm_wt_MoneyCD_hi","15.9","02_analysis.R",1,"Working time.","ce in means, \rn{dm_wt_MoneyCD} seconds, is imprecise (95\% confidence interval from \rn{dm_wt_MoneyCD_lo} to \rn{dm_wt_MoneyCD_hi}; randomization $p\rp{rand_wt_MoneyCD}$)"
+"dm_wt_MoneyCD_lo","-3.0","02_analysis.R",1,"Working time.","yCD}\%), but the difference in means, \rn{dm_wt_MoneyCD} seconds, is imprecise (95\% confidence interval from \rn{dm_wt_MoneyCD_lo} to \rn{dm_wt_MoneyCD_hi}; randomization"
+"dm_wt_UPCD","9.2","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_UPCD_hi","20.8","02_analysis.R",0,"(not quoted in the text)",NA
+"dm_wt_UPCD_lo","-2.4","02_analysis.R",0,"(not quoted in the text)",NA
+"donations_exact","347.9","02_analysis.R",1,"Procedures","    The subjects in CD completed \rn{cd_sliders_b2} sliders in the bonus block, which correspond to \rn{donations_exact} ILS at the conversion rate. The experime"
+"donations_ils","366","02_analysis.R",1,"Procedures"," conversion rate. The experimental software rounded each subject's donation up to a whole shekel, which gives \rn{donations_ils} ILS. We transferred 361 ILS for these sess"
+"earn_max","97","02_analysis.R",1,"Procedures","fee of 20 ILS. Each subject's payment was rounded up to a whole shekel. Earnings ranged from \rn{earn_min} to \rn{earn_max} ILS, with a mean of \rn{earn_mean} ILS (about 1"
+"earn_mean","68","02_analysis.R",1,"Procedures","ent was rounded up to a whole shekel. Earnings ranged from \rn{earn_min} to \rn{earn_max} ILS, with a mean of \rn{earn_mean} ILS (about 19 USD). We made the donations afte"
+"earn_min","45","02_analysis.R",1,"Procedures","ditional show-up fee of 20 ILS. Each subject's payment was rounded up to a whole shekel. Earnings ranged from \rn{earn_min} to \rn{earn_max} ILS, with a mean of \rn{earn_m"
+"holm_out_MICD","0.047","02_analysis.R",1,"Output."," UP ($p\rp{mw_out_UPCD}$), and both remain below 5\% after Holm's correction for the three pairwise tests ($p=\rn{holm_out_MICD}$ and $p=\rn{holm_out_UPCD}$)."
 "holm_out_MIUP","0.384","02_analysis.R",0,"(not quoted in the text)",NA
-"holm_out_UPCD","0.014","02_analysis.R",1,"Subject-level changes (exploratory)","the three pairwise comparisons, the Mann--Whitney $p$-values for output are \rn{holm_out_MICD} (MI vs CD) and \rn{holm_out_UPCD} (UP vs CD)."
+"holm_out_UPCD","0.014","02_analysis.R",1,"Output.","and both remain below 5\% after Holm's correction for the three pairwise tests ($p=\rn{holm_out_MICD}$ and $p=\rn{holm_out_UPCD}$)."
 "holm_owt_MICD","0.121","02_analysis.R",0,"(not quoted in the text)",NA
 "holm_owt_MIUP","0.562","02_analysis.R",0,"(not quoted in the text)",NA
 "holm_owt_UPCD","0.049","02_analysis.R",0,"(not quoted in the text)",NA
 "holm_wt_MICD","0.166","02_analysis.R",0,"(not quoted in the text)",NA
 "holm_wt_MIUP","0.798","02_analysis.R",0,"(not quoted in the text)",NA
 "holm_wt_UPCD","0.166","02_analysis.R",0,"(not quoted in the text)",NA
-"mde_d","0.64","02_analysis.R",1,"Pre-registered analysis","le test has 80\% power to detect only a difference of \rn{mde_seconds} seconds in the change in working time (\rn{mde_d} standard deviations), which is larger than any dif"
-"mde_seconds","16","02_analysis.R",1,"Pre-registered analysis","}). With \rn{n_per_group} subjects per group, a two-sample test has 80\% power to detect only a difference of \rn{mde_seconds} seconds in the change in working time (\rn{m"
-"mean_wt_CD","6.7","02_analysis.R",1,"Working time.","r: \rn{pct_up_wt_MI}\% under MI and \rn{pct_up_wt_UP}\% under UP. Under the charity bonus, the mean change of \rn{mean_wt_CD} seconds is driven by a small number of subjec"
-"med_out_CD","1.2","02_analysis.R",2,"Introduction; Output.","ine block, the charity bonus raised output less than the two monetary bonuses: the median subject in CD added \rn{med_out_CD} sliders per period, compared to \rn{med_out_M"
-"med_out_MI","2.7","02_analysis.R",2,"Introduction; Output.","than the two monetary bonuses: the median subject in CD added \rn{med_out_CD} sliders per period, compared to \rn{med_out_MI} in MI and \rn{med_out_UP} in UP. The differen"
-"med_out_UP","2.9","02_analysis.R",2,"Introduction; Output.","ses: the median subject in CD added \rn{med_out_CD} sliders per period, compared to \rn{med_out_MI} in MI and \rn{med_out_UP} in UP. The difference is clear in rank-based "
-"med_wt_CD","0","02_analysis.R",1,"Working time."," is driven by a small number of subjects who increased their working time substantially. The median change is \rw{med_wt_CD}, the increase is not significant ($p\rp{wilcox"
-"money_d_out","3.53","02_analysis.R",2,"Output.; How much is a donated point worth?"," together). The difference in means is smaller: \rn{cd_d_out} additional sliders per period in CD compared to \rn{money_d_out} in MI and UP together (permutation $p\rp{per"
+"mde_d","0.64","02_analysis.R",1,"Pre-registered analysis","le test of the change in working time has 80\% power to detect only a difference of \rn{mde_seconds} seconds (\rn{mde_d} standard deviations). We therefore turn to compari"
+"mde_seconds","16","02_analysis.R",1,"Pre-registered analysis","rved variation, a two-sample test of the change in working time has 80\% power to detect only a difference of \rn{mde_seconds} seconds (\rn{mde_d} standard deviations). We"
+"mean_out_CD","2.25","02_analysis.R",0,"(not quoted in the text)",NA
+"mean_out_MI","3.07","02_analysis.R",0,"(not quoted in the text)",NA
+"mean_out_Money","3.53","02_analysis.R",0,"(not quoted in the text)",NA
+"mean_out_UP","3.99","02_analysis.R",0,"(not quoted in the text)",NA
+"mean_wt_CD","6.7","02_analysis.R",1,"Working time.","p_wt_CD}\% of the subjects worked longer, the median change is \rn{med_wt_CD} seconds, and the mean change of \rn{mean_wt_CD} seconds reflects a small number of subjects w"
+"mean_wt_MI","10.3","02_analysis.R",0,"(not quoted in the text)",NA
+"mean_wt_Money","13.1","02_analysis.R",0,"(not quoted in the text)",NA
+"mean_wt_UP","15.8","02_analysis.R",0,"(not quoted in the text)",NA
+"med_out_CD","1.2","02_analysis.R",1,"Output.","ragraph{Output.} Output rose between the blocks in all three groups, and least in CD: the median increase was \rn{med_out_CD} sliders per period in CD, compared to \rn{med"
+"med_out_MI","2.7","02_analysis.R",1,"Output."," three groups, and least in CD: the median increase was \rn{med_out_CD} sliders per period in CD, compared to \rn{med_out_MI} in MI and \rn{med_out_UP} in UP. A rank-sum t"
+"med_out_Money","2.9","02_analysis.R",0,"(not quoted in the text)",NA
+"med_out_UP","2.9","02_analysis.R",1,"Output.","n CD: the median increase was \rn{med_out_CD} sliders per period in CD, compared to \rn{med_out_MI} in MI and \rn{med_out_UP} in UP. A rank-sum test rejects the equality o"
+"med_wt_CD","0.0","02_analysis.R",1,"Working time.","and \rn{pct_up_wt_UP}\% in UP. In CD, \rn{pct_up_wt_CD}\% of the subjects worked longer, the median change is \rn{med_wt_CD} seconds, and the mean change of \rn{mean_wt_CD"
+"med_wt_MI","2.6","02_analysis.R",0,"(not quoted in the text)",NA
+"med_wt_Money","2.1","02_analysis.R",0,"(not quoted in the text)",NA
+"med_wt_UP","1.3","02_analysis.R",0,"(not quoted in the text)",NA
+"money_d_out","3.53","02_analysis.R",2,"Output.; Relative magnitude of the observed output changes","he difference in means is less clear. Output rose on average by \rn{cd_d_out} sliders per period in CD and by \rn{money_d_out} in MI and UP together, a difference of \rn{d"
+"n_age","116","02_analysis.R",0,"(not quoted in the text)",NA
 "n_int_subj","116","02_analysis.R",0,"(not quoted in the text)",NA
-"n_late_periods","8","02_analysis.R",1,"Overview","f the second block onward, the CD group worked the least of the three groups in \rw{cd_lowest_periods} of the \rw{n_late_periods} remaining periods. Output follows the sam"
-"n_norest_CD","13","02_analysis.R",1,"Working time.","d in the baseline block cannot increase her working time, and by chance, there were more such subjects in CD (\rn{n_norest_CD}) than in MI (\rn{n_norest_MI}) and UP (\rn{n"
-"n_norest_MI","6","02_analysis.R",1,"Working time."," increase her working time, and by chance, there were more such subjects in CD (\rn{n_norest_CD}) than in MI (\rn{n_norest_MI}) and UP (\rn{n_norest_UP}; Fisher $p\rp{nore"
-"n_norest_UP","11","02_analysis.R",1,"Working time.",", and by chance, there were more such subjects in CD (\rn{n_norest_CD}) than in MI (\rn{n_norest_MI}) and UP (\rn{n_norest_UP}; Fisher $p\rp{norest}$). Among the subjects "
-"n_per_group","39","02_analysis.R",4,"Procedures; Overview; Pre-registered analysis; Subject-level changes (exploratory)","ions and before the eight main sessions (19--26 March 2023). We collected data from \rn{n_subjects} subjects (\rn{n_per_group} per treatment); because of budget and time c"
+"n_late_periods","8","02_analysis.R",1,"Overview","of the bonus block onward, the CD group worked the least of the three groups in \rw{cd_lowest_periods} of the \rw{n_late_periods} remaining periods. Output follows the sam"
+"n_nopilot","111","02_analysis.R",0,"(not quoted in the text)",NA
+"n_norest","30","02_analysis.R",1,"The 90-second ceiling.","b:A2}). The subsample is smaller, so this result by itself does not show that the ceiling drives the gap. The \rn{n_norest} subjects who never rested in the baseline block"
+"n_norest_CD","13","02_analysis.R",2,"Procedures; The 90-second ceiling.","and the number of subjects who never used leisure in the baseline block ranges from \rn{n_norest_MI} in MI to \rn{n_norest_CD} in CD. Our main comparisons, therefore, use "
+"n_norest_MI","6","02_analysis.R",2,"Procedures; The 90-second ceiling.","P group \rn{base_out_UP}, and the number of subjects who never used leisure in the baseline block ranges from \rn{n_norest_MI} in MI to \rn{n_norest_CD} in CD. Our main co"
+"n_norest_UP","11","02_analysis.R",1,"The 90-second ceiling.","orking time, and there were more such subjects in CD (\rn{n_norest_CD}) than in MI (\rn{n_norest_MI}) and UP (\rn{n_norest_UP}; Fisher $p\rp{norest}$). Part of the differe"
+"n_per_group","39","02_analysis.R",5,"Procedures; Overview; Pre-registered analysis; Subject-level changes (exploratory)","ions and before the eight main sessions (19--26 March 2023). We collected data from \rn{n_subjects} subjects (\rn{n_per_group} per treatment); because of budget and time c"
+"n_rate","117","02_analysis.R",0,"(not quoted in the text)",NA
 "n_rest_CD","26","02_analysis.R",0,"(not quoted in the text)",NA
 "n_rest_MI","33","02_analysis.R",0,"(not quoted in the text)",NA
 "n_rest_UP","28","02_analysis.R",0,"(not quoted in the text)",NA
 "n_sessions","9","02_analysis.R",1,"Procedures","e experiment at the Experimental Economics Laboratory of Ben-Gurion University of the Negev in March 2023, in \rw{n_sessions} sessions with \rn{session_min} to \rn{session"
-"n_subjects","117","02_analysis.R",3,"Abstract; Introduction; Procedures","kers as much as the same amount added to their pay. We design a pre-registered laboratory experiment in which \rn{n_subjects} participants perform a slider task and can sw"
+"n_subjects","117","02_analysis.R",3,"Abstract; Introduction; Procedures"," social responsibility (CSR) programs are tied to employees' work. In a pre-registered laboratory experiment, \rn{n_subjects} subjects perform a slider task and can switch"
 "n_zero_work","249","02_analysis.R",0,"(not quoted in the text)",NA
-"norest_out_CD","1.0","02_analysis.R",1,"Working time.","jects who never rested in the baseline block could still produce more, and those in CD raised their output by \rn{norest_out_CD} sliders per period, compared to \rn{norest"
-"norest_out_MI","2.5","02_analysis.R",1,"Working time.","still produce more, and those in CD raised their output by \rn{norest_out_CD} sliders per period, compared to \rn{norest_out_MI} in MI and \rn{norest_out_UP} in UP."
-"norest_out_UP","2.3","02_analysis.R",1,"Working time."," in CD raised their output by \rn{norest_out_CD} sliders per period, compared to \rn{norest_out_MI} in MI and \rn{norest_out_UP} in UP."
+"norest_out_CD","1.0","02_analysis.R",1,"The 90-second ceiling.","ine block suggest that it does not: they had no room to increase their working time, yet their output rose by \rn{norest_out_CD} sliders per period in CD, compared to \rn{"
+"norest_out_MI","2.5","02_analysis.R",1,"The 90-second ceiling.","ncrease their working time, yet their output rose by \rn{norest_out_CD} sliders per period in CD, compared to \rn{norest_out_MI} in MI and \rn{norest_out_UP} in UP (rank-s"
+"norest_out_UP","2.3","02_analysis.R",1,"The 90-second ceiling.","et their output rose by \rn{norest_out_CD} sliders per period in CD, compared to \rn{norest_out_MI} in MI and \rn{norest_out_UP} in UP (rank-sum $p\rp{norest_mw_out_MoneyC"
 "out_b1","9.5","02_analysis.R",1,"Overview"," and completed \rn{out_b2_MI}, \rn{out_b2_UP}, and \rn{out_b2_CD} sliders, compared to \rn{wt_b1} seconds and \rn{out_b1} sliders in the baseline block."
 "out_b2_CD","11.9","02_analysis.R",1,"Overview","b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per period and completed \rn{out_b2_MI}, \rn{out_b2_UP}, and \rn{out_b2_CD} sliders, compared to \rn{wt_b1} seconds and \r"
 "out_b2_MI","13.2","02_analysis.R",1,"Overview","UP, and CD worked on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per period and completed \rn{out_b2_MI}, \rn{out_b2_UP}, and \rn{out_b2_CD} sliders, c"
 "out_b2_UP","12.7","02_analysis.R",1,"Overview","d on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per period and completed \rn{out_b2_MI}, \rn{out_b2_UP}, and \rn{out_b2_CD} sliders, compared to \rn{w"
-"out_base_mean","9.5","02_analysis.R",1,"Task and payoffs",", which corresponds to 13.5 sliders at the baseline piece rate. For comparison, the average subject completed \rn{out_base_mean} sliders per period in the baseline block. "
-"p_b2_out_pool","0.064","02_analysis.R",1,"Robustness","cise. Pooling MI and UP, the difference from CD in output is marginally significant in both specifications ($p\rp{b2_out_pool}$ and $p\rp{did_out_pool}$). Appendix Table~\"
-"p_b2_out_UPCD","0.058","02_analysis.R",1,"Robustness","nts on MI and UP are positive for every outcome, the UP--CD difference in output is marginally significant ($p\rp{b2_out_UPCD}$ and $p\rp{did_out_UPCD}$), and the MI--CD d"
+"out_base_mean","9.5","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2_out_MICD","0.187","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2_out_pool","0.064","02_analysis.R",1,"Robustness"," \rn{dids_out_pool_hi}). Without the session controls, the estimates are similar and slightly less precise ($p\rp{b2_out_pool}$ and $p\rp{did_out_pool}$). The differences "
+"p_b2_out_UPCD","0.058","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2_owt_MICD","0.319","02_analysis.R",0,"(not quoted in the text)",NA
 "p_b2_owt_pool","0.178","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2_owt_UPCD","0.174","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2_wt_MICD","0.333","02_analysis.R",0,"(not quoted in the text)",NA
 "p_b2_wt_pool","0.124","02_analysis.R",0,"(not quoted in the text)",NA
-"p_did_out_pool","0.077","02_analysis.R",2,"Output.; Robustness"," pooled monetary bonus raised output by \rn{did_out_pool_b} sliders per period more than the charity bonus ($p\rp{did_out_pool}$; Table~\ref{tab:robust})."
-"p_did_out_UPCD","0.051","02_analysis.R",1,"Robustness","itive for every outcome, the UP--CD difference in output is marginally significant ($p\rp{b2_out_UPCD}$ and $p\rp{did_out_UPCD}$), and the MI--CD differences are positive "
+"p_b2_wt_UPCD","0.082","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2s_out_MICD","0.181","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2s_out_pool","0.048","02_analysis.R",1,"Robustness","y treatments together and CD is \rn{b2s_out_pool_b} sliders per period in the baseline-adjusted regression ($p\rp{b2s_out_pool}$; 95\% confidence interval from \rn{b2s_out"
+"p_b2s_out_UPCD","0.036","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2s_owt_MICD","0.316","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2s_owt_pool","0.159","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2s_owt_UPCD","0.143","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2s_wt_MICD","0.314","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2s_wt_pool","0.101","02_analysis.R",0,"(not quoted in the text)",NA
+"p_b2s_wt_UPCD","0.057","02_analysis.R",0,"(not quoted in the text)",NA
+"p_ceiling_inter","0.737","02_analysis.R",1,"The 90-second ceiling.","nges between money and charity does not differ significantly between the two kinds of subjects (interaction $p\rp{ceiling_inter}$). We defined these subgroups after examin"
+"p_did_out_MICD","0.282","02_analysis.R",0,"(not quoted in the text)",NA
+"p_did_out_pool","0.077","02_analysis.R",1,"Robustness"," Without the session controls, the estimates are similar and slightly less precise ($p\rp{b2_out_pool}$ and $p\rp{did_out_pool}$). The differences in working time and in o"
+"p_did_out_UPCD","0.051","02_analysis.R",0,"(not quoted in the text)",NA
+"p_did_owt_MICD","0.439","02_analysis.R",0,"(not quoted in the text)",NA
 "p_did_owt_pool","0.203","02_analysis.R",0,"(not quoted in the text)",NA
+"p_did_owt_UPCD","0.152","02_analysis.R",0,"(not quoted in the text)",NA
+"p_did_wt_MICD","0.478","02_analysis.R",0,"(not quoted in the text)",NA
 "p_did_wt_pool","0.184","02_analysis.R",0,"(not quoted in the text)",NA
+"p_did_wt_UPCD","0.125","02_analysis.R",0,"(not quoted in the text)",NA
+"p_dids_out_MICD","0.269","02_analysis.R",0,"(not quoted in the text)",NA
+"p_dids_out_pool","0.061","02_analysis.R",1,"Robustness","_lo} to \rn{b2s_out_pool_hi}) and \rn{dids_out_pool_b} sliders in the difference-in-differences regression ($p\rp{dids_out_pool}$; from \rn{dids_out_pool_lo} to \rn{dids_o"
+"p_dids_out_UPCD","0.032","02_analysis.R",0,"(not quoted in the text)",NA
+"p_dids_owt_MICD","0.432","02_analysis.R",0,"(not quoted in the text)",NA
+"p_dids_owt_pool","0.185","02_analysis.R",0,"(not quoted in the text)",NA
+"p_dids_owt_UPCD","0.124","02_analysis.R",0,"(not quoted in the text)",NA
+"p_dids_wt_MICD","0.457","02_analysis.R",0,"(not quoted in the text)",NA
+"p_dids_wt_pool","0.161","02_analysis.R",0,"(not quoted in the text)",NA
+"p_dids_wt_UPCD","0.092","02_analysis.R",0,"(not quoted in the text)",NA
 "p_fisher_out_MICD","0.047","02_analysis.R",0,"(not quoted in the text)",NA
 "p_fisher_out_MIUP","1.000","02_analysis.R",0,"(not quoted in the text)",NA
-"p_fisher_out_MoneyCD","0.014","02_analysis.R",1,"Output.","(\rn{pct_up_out_MI}\% in MI and \rn{pct_up_out_UP}\% in UP), compared to \rn{pct_up_out_CD}\% in CD (Fisher $p\rp{fisher_out_MoneyCD}$ for CD against MI and UP together). "
+"p_fisher_out_MoneyCD","0.014","02_analysis.R",1,"Output.","(\rn{pct_up_out_MI}\% in MI and \rn{pct_up_out_UP}\% in UP), compared to \rn{pct_up_out_CD}\% in CD (Fisher $p\rp{fisher_out_MoneyCD}$ for CD against MI and UP together)."
 "p_fisher_out_UPCD","0.114","02_analysis.R",0,"(not quoted in the text)",NA
 "p_fisher_owt_MICD","0.310","02_analysis.R",0,"(not quoted in the text)",NA
 "p_fisher_owt_MIUP","1.000","02_analysis.R",0,"(not quoted in the text)",NA
@@ -67,101 +203,180 @@
 "p_fisher_wt_MIUP","0.479","02_analysis.R",0,"(not quoted in the text)",NA
 "p_fisher_wt_MoneyCD","0.029","02_analysis.R",0,"(not quoted in the text)",NA
 "p_fisher_wt_UPCD","0.174","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_out_MICD","0.047","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_out_MIUP","0.384","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_out_UPCD","0.014","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_owt_MICD","0.121","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_owt_MIUP","0.562","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_owt_UPCD","0.049","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_wt_MICD","0.166","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_wt_MIUP","0.798","02_analysis.R",0,"(not quoted in the text)",NA
-"p_holm_wt_UPCD","0.166","02_analysis.R",0,"(not quoted in the text)",NA
-"p_int_did_CD","0.000","02_analysis.R",1,"Extensive and intensive margins","s in which subjects worked, intensity rose significantly under the charity bonus (difference-in-differences $p\rp{int_did_CD}$), and the monetary bonuses did not raise it "
+"p_int_did_CD","0.000","02_analysis.R",1,"Working time and production rate","d only over the periods in which subjects worked, the production rate rose in CD (difference-in-differences $p\rp{int_did_CD}$), and the additional increase in the monetar"
 "p_int_did_MI","0.346","02_analysis.R",0,"(not quoted in the text)",NA
-"p_int_did_pool","0.364","02_analysis.R",1,"Extensive and intensive margins","-in-differences $p\rp{int_did_CD}$), and the monetary bonuses did not raise it further (difference from CD: $p\rp{int_did_pool}$ for MI and UP together; rank test on subje"
+"p_int_did_pool","0.364","02_analysis.R",1,"Working time and production rate","p\rp{int_did_CD}$), and the additional increase in the monetary treatments is positive but not significant ($p\rp{int_did_pool}$; rank-sum test on subject-level changes $p"
 "p_int_did_UP","0.500","02_analysis.R",0,"(not quoted in the text)",NA
 "p_int_mw_MICD","0.177","02_analysis.R",0,"(not quoted in the text)",NA
-"p_int_mw_MoneyCD","0.161","02_analysis.R",1,"Extensive and intensive margins","urther (difference from CD: $p\rp{int_did_pool}$ for MI and UP together; rank test on subject-level changes $p\rp{int_mw_MoneyCD}$). The gap between charity and money ther"
+"p_int_mw_MoneyCD","0.161","02_analysis.R",1,"Working time and production rate","ry treatments is positive but not significant ($p\rp{int_did_pool}$; rank-sum test on subject-level changes $p\rp{int_mw_MoneyCD}$). The latter comparison conditions on wo"
 "p_int_mw_UPCD","0.282","02_analysis.R",0,"(not quoted in the text)",NA
-"p_kw_out","0.010","02_analysis.R",1,"Output.","monetary treatments ($p\rp{mw_out_MoneyCD}$), and so does the Kruskal--Wallis test across the three groups ($p\rp{kw_out}$). In the pairwise comparisons, CD raised output "
-"p_mw_out_MICD","0.024","02_analysis.R",1,"Output."," test across the three groups ($p\rp{kw_out}$). In the pairwise comparisons, CD raised output less than MI ($p\rp{mw_out_MICD}$) and less than UP ($p\rp{mw_out_UPCD}$), an"
-"p_mw_out_MIUP","0.384","02_analysis.R",1,"Unpacking the monetary bonus","q\rn{prereg_MIUP_pmin}$), in the subject-level tests (Mann--Whitney $p\rp{mw_wt_MIUP}$ for working time and $p\rp{mw_out_MIUP}$ for output), and in the robustness regressi"
-"p_mw_out_MoneyCD","0.003","02_analysis.R",2,"Abstract; Output.","however, the typical subject responds less to the charity bonus than to the two monetary bonuses (rank test $p\rp{mw_out_MoneyCD}$), although the difference in means is sm"
-"p_mw_out_UPCD","0.005","02_analysis.R",1,"Output.","_out}$). In the pairwise comparisons, CD raised output less than MI ($p\rp{mw_out_MICD}$) and less than UP ($p\rp{mw_out_UPCD}$), and both comparisons remain significant a"
+"p_kw_out","0.010","02_analysis.R",0,"(not quoted in the text)",NA
+"p_kw_wt","0.085","02_analysis.R",0,"(not quoted in the text)",NA
+"p_mw_out_MICD","0.024","02_analysis.R",1,"Output.","ut_MoneyCD}$). In the pairwise comparisons, the rank-sum tests indicate smaller increases in CD than in MI ($p\rp{mw_out_MICD}$) and than in UP ($p\rp{mw_out_UPCD}$), and "
+"p_mw_out_MIUP","0.384","02_analysis.R",1,"The two monetary contracts","$p\geq\rn{prereg_MIUP_pmin}$), in the subject-level tests (rank-sum $p\rp{mw_wt_MIUP}$ for working time and $p\rp{mw_out_MIUP}$ for output), and in the regressions of Tabl"
+"p_mw_out_MoneyCD","0.003","02_analysis.R",2,"Abstract; Output.","tput, the increases are smaller under the charity contract than under the monetary contracts (rank-sum test $p\rp{mw_out_MoneyCD}$): a subject under a monetary contract ha"
+"p_mw_out_UPCD","0.005","02_analysis.R",1,"Output.","isons, the rank-sum tests indicate smaller increases in CD than in MI ($p\rp{mw_out_MICD}$) and than in UP ($p\rp{mw_out_UPCD}$), and both remain below 5\% after Holm's co"
 "p_mw_owt_MICD","0.060","02_analysis.R",0,"(not quoted in the text)",NA
 "p_mw_owt_MIUP","0.562","02_analysis.R",0,"(not quoted in the text)",NA
-"p_mw_owt_MoneyCD","0.013","02_analysis.R",1,"Extensive and intensive margins","ces among the treatments are small. The rank test of CD against the two monetary treatments is significant ($p\rp{mw_owt_MoneyCD}$). However, this measure is zero in the \"
+"p_mw_owt_MoneyCD","0.013","02_analysis.R",1,"Working time and production rate","hich is zero in periods without work, rose less in CD than in the monetary treatments in the rank-sum test ($p\rp{mw_owt_MoneyCD}$). Computed only over the periods in whic"
 "p_mw_owt_UPCD","0.016","02_analysis.R",0,"(not quoted in the text)",NA
 "p_mw_wt_MICD","0.055","02_analysis.R",0,"(not quoted in the text)",NA
-"p_mw_wt_MIUP","0.798","02_analysis.R",1,"Unpacking the monetary bonus","in the pre-registered regressions ($p\geq\rn{prereg_MIUP_pmin}$), in the subject-level tests (Mann--Whitney $p\rp{mw_wt_MIUP}$ for working time and $p\rp{mw_out_MIUP}$ for"
-"p_mw_wt_MoneyCD","0.027","02_analysis.R",1,"Working time.","jects increased their working time. The rank test of CD against the two monetary treatments is significant ($p\rp{mw_wt_MoneyCD}$), but the difference in means is not (per"
+"p_mw_wt_MIUP","0.798","02_analysis.R",1,"The two monetary contracts"," regressions of Table~\ref{tab:prereg} ($p\geq\rn{prereg_MIUP_pmin}$), in the subject-level tests (rank-sum $p\rp{mw_wt_MIUP}$ for working time and $p\rp{mw_out_MIUP}$ for"
+"p_mw_wt_MoneyCD","0.027","02_analysis.R",1,"Working time.","istributions of changes differ between CD and the two monetary treatments in the rank-based tests (rank-sum $p\rp{mw_wt_MoneyCD}$; probability of superiority \rn{ps_wt_Mon"
 "p_mw_wt_UPCD","0.057","02_analysis.R",0,"(not quoted in the text)",NA
-"p_norest","0.168","02_analysis.R",1,"Working time."," more such subjects in CD (\rn{n_norest_CD}) than in MI (\rn{n_norest_MI}) and UP (\rn{n_norest_UP}; Fisher $p\rp{norest}$). Among the subjects who did rest in the baselin"
-"p_perm_out_MICD","0.283","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_out_MIUP","0.253","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_out_MoneyCD","0.072","02_analysis.R",1,"Output.","_d_out} additional sliders per period in CD compared to \rn{money_d_out} in MI and UP together (permutation $p\rp{perm_out_MoneyCD}$), because a minority of the CD subject"
-"p_perm_out_UPCD","0.048","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_owt_MICD","0.427","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_owt_MIUP","0.401","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_owt_MoneyCD","0.178","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_owt_UPCD","0.148","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_wt_MICD","0.472","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_wt_MIUP","0.332","02_analysis.R",0,"(not quoted in the text)",NA
-"p_perm_wt_MoneyCD","0.182","02_analysis.R",1,"Working time.","monetary treatments is significant ($p\rp{mw_wt_MoneyCD}$), but the difference in means is not (permutation $p\rp{perm_wt_MoneyCD}$)."
-"p_perm_wt_UPCD","0.120","02_analysis.R",0,"(not quoted in the text)",NA
-"p_prereg_MIUP_min","0.620","02_analysis.R",0,"(not quoted in the text)",NA
+"p_nopilot_mw_out_MoneyCD","0.006","02_analysis.R",1,"Robustness","out its six subjects, the rank-sum test of the change in output in the monetary treatments against CD gives $p\rp{nopilot_mw_out_MoneyCD}$ (randomization test on ranks $p\"
+"p_nopilot_mw_wt_MoneyCD","0.047","02_analysis.R",0,"(not quoted in the text)",NA
+"p_nopilot_rand_out_MoneyCD","0.071","02_analysis.R",1,"Robustness","on ranks $p\rp{nopilot_randrank_out_MoneyCD}$), and the randomization test of the difference in means gives $p\rp{nopilot_rand_out_MoneyCD}$. Appendix Table~\ref{tab:A1} r"
+"p_nopilot_randrank_out_MoneyCD","0.003","02_analysis.R",1,"Robustness","put in the monetary treatments against CD gives $p\rp{nopilot_mw_out_MoneyCD}$ (randomization test on ranks $p\rp{nopilot_randrank_out_MoneyCD}$), and the randomization te"
+"p_norest","0.168","02_analysis.R",1,"The 90-second ceiling."," more such subjects in CD (\rn{n_norest_CD}) than in MI (\rn{n_norest_MI}) and UP (\rn{n_norest_UP}; Fisher $p\rp{norest}$). Part of the difference in the share of subject"
+"p_norest_mw_out_MoneyCD","0.002","02_analysis.R",1,"The 90-second ceiling.","t_CD} sliders per period in CD, compared to \rn{norest_out_MI} in MI and \rn{norest_out_UP} in UP (rank-sum $p\rp{norest_mw_out_MoneyCD}$ for CD against the monetary treat"
+"p_prereg_out_joint","0.528","02_analysis.R",0,"(not quoted in the text)",NA
 "p_prereg_out_MoneyCD","0.283","02_analysis.R",0,"(not quoted in the text)",NA
+"p_prereg_owt_joint","0.670","02_analysis.R",0,"(not quoted in the text)",NA
 "p_prereg_owt_MoneyCD","0.415","02_analysis.R",0,"(not quoted in the text)",NA
-"p_prereg_wt_CD","0.088","02_analysis.R",1,"Pre-registered analysis","P} seconds per period ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and CD by \rn{prereg_wt_CD} seconds ($p\rp{prereg_wt_CD}$). All three bonuses raised output and outp"
-"p_prereg_wt_MI","0.001","02_analysis.R",1,"Pre-registered analysis","aseline block, MI and UP raised working time by \rn{prereg_wt_MI} and \rn{prereg_wt_UP} seconds per period ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and CD by \rn{p"
+"p_prereg_wt_CD","0.088","02_analysis.R",1,"Pre-registered analysis","_UP} seconds in UP ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and by \rn{prereg_wt_CD} seconds in CD ($p\rp{prereg_wt_CD}$). Output per working second was higher in "
+"p_prereg_wt_joint","0.425","02_analysis.R",0,"(not quoted in the text)",NA
+"p_prereg_wt_MI","0.001","02_analysis.R",1,"Pre-registered analysis","onus block was higher by \rn{prereg_wt_MI} seconds per period in MI and by \rn{prereg_wt_UP} seconds in UP ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and by \rn{prer"
 "p_prereg_wt_MoneyCD","0.234","02_analysis.R",0,"(not quoted in the text)",NA
-"p_prereg_wt_UP","0.000","02_analysis.R",1,"Pre-registered analysis","raised working time by \rn{prereg_wt_MI} and \rn{prereg_wt_UP} seconds per period ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and CD by \rn{prereg_wt_CD} seconds ($p\"
+"p_prereg_wt_UP","0.000","02_analysis.R",1,"Pre-registered analysis","\rn{prereg_wt_MI} seconds per period in MI and by \rn{prereg_wt_UP} seconds in UP ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and by \rn{prereg_wt_CD} seconds in CD ("
+"p_rand_out_MICD","0.275","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_out_MIUP","0.232","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_out_MoneyCD","0.058","02_analysis.R",1,"Output.","liders with a 95\% confidence interval from \rn{dm_out_MoneyCD_lo} to \rn{dm_out_MoneyCD_hi} (randomization $p\rp{rand_out_MoneyCD}$). In the pairwise comparisons, the ran"
+"p_rand_out_UPCD","0.037","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_owt_MICD","0.436","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_owt_MIUP","0.388","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_owt_MoneyCD","0.169","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_owt_UPCD","0.136","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_wt_MICD","0.465","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_wt_MIUP","0.275","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rand_wt_MoneyCD","0.152","02_analysis.R",1,"Working time.",", is imprecise (95\% confidence interval from \rn{dm_wt_MoneyCD_lo} to \rn{dm_wt_MoneyCD_hi}; randomization $p\rp{rand_wt_MoneyCD}$)."
+"p_rand_wt_UPCD","0.097","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_out_MICD","0.023","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_out_MIUP","0.361","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_out_MoneyCD","0.002","02_analysis.R",1,"Output.","CD and in the two monetary treatments ($p\rp{mw_out_MoneyCD}$), and the randomization test on ranks agrees ($p\rp{randrank_out_MoneyCD}$). The corresponding effect size is"
+"p_randrank_out_UPCD","0.003","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_owt_MICD","0.065","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_owt_MIUP","0.567","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_owt_MoneyCD","0.011","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_owt_UPCD","0.014","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_wt_MICD","0.048","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_wt_MIUP","0.788","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_wt_MoneyCD","0.017","02_analysis.R",0,"(not quoted in the text)",NA
+"p_randrank_wt_UPCD","0.037","02_analysis.R",0,"(not quoted in the text)",NA
 "p_rest_fi_wt_MICD","0.139","02_analysis.R",0,"(not quoted in the text)",NA
-"p_rest_fi_wt_MoneyCD","0.056","02_analysis.R",1,"Working time.","rked longer under the charity bonus, compared to \rn{rest_pct_up_wt_MI}\% under each monetary bonus (Fisher $p\rp{rest_fi_wt_MoneyCD}$; Appendix Table~\ref{tab:A2}). The g"
+"p_rest_fi_wt_MoneyCD","0.056","02_analysis.R",1,"The 90-second ceiling.","ct_up_wt_CD}\% worked longer in CD, compared to \rn{rest_pct_up_wt_MI}\% in each monetary treatment (Fisher $p\rp{rest_fi_wt_MoneyCD}$), and the rank-sum tests of CD again"
 "p_rest_mw_out_MICD","0.348","02_analysis.R",0,"(not quoted in the text)",NA
-"p_rest_mw_out_MoneyCD","0.145","02_analysis.R",0,"(not quoted in the text)",NA
+"p_rest_mw_out_MoneyCD","0.145","02_analysis.R",1,"The 90-second ceiling."," against the monetary treatments are no longer significant (working time $p\rp{rest_mw_wt_MoneyCD}$, output $p\rp{rest_mw_out_MoneyCD}$; Appendix Table~\ref{tab:A2}). The "
 "p_rest_mw_out_UPCD","0.100","02_analysis.R",0,"(not quoted in the text)",NA
-"p_rest_mw_wt_MoneyCD","0.120","02_analysis.R",0,"(not quoted in the text)",NA
-"p_wilcox_wt_CD","0.244","02_analysis.R",1,"Working time.","sed their working time substantially. The median change is \rw{med_wt_CD}, the increase is not significant ($p\rp{wilcox_wt_CD}$), and \rn{pct_up_wt_CD}\% of the subjects "
-"p_wilcox_wt_MI","0.000","02_analysis.R",0,"(not quoted in the text)",NA
-"p_wilcox_wt_MIUP_max","0.000","02_analysis.R",1,"Working time.","\paragraph{Working time.} Turning to working time, both monetary bonuses raised it significantly (Wilcoxon $p\rp{wilcox_wt_MIUP_max}$), and most subjects worked longer: \"
-"p_wilcox_wt_UP","0.000","02_analysis.R",0,"(not quoted in the text)",NA
-"pct_female","44","02_analysis.R",1,"Procedures"," test for the female share, Fisher's exact test for charity choice, Kruskal--Wallis tests otherwise. Overall: \rn{pct_female}\% female, mean age \rn{age_mean} (SD \rn{age_"
-"pct_full_time_b2","70","02_analysis.R",1,"Pre-registered analysis","wer to detect differences among the bonuses in our data, for two reasons. First, working time is censored. In \rn{pct_full_time_b2}\% of the subject-periods in the second "
-"pct_periods_leisure","37","02_analysis.R",1,"Outcome variables"," captures the extensive margin of effort---the choice to work rather than rest. Subjects used leisure mode in \rn{pct_periods_leisure}\% of the subject-periods and did not"
+"p_rest_mw_wt_MoneyCD","0.120","02_analysis.R",1,"The 90-second ceiling.","CD}$), and the rank-sum tests of CD against the monetary treatments are no longer significant (working time $p\rp{rest_mw_wt_MoneyCD}$, output $p\rp{rest_mw_out_MoneyCD}$;"
+"p_sign_out_CD","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_sign_out_MI","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_sign_out_Money","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_sign_out_UP","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_sign_wt_CD","0.442","02_analysis.R",0,"(not quoted in the text)",NA
+"p_sign_wt_MI","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_sign_wt_Money","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_sign_wt_UP","0.002","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_out_CD","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_out_max","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_out_MI","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_out_Money","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_out_UP","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_wt_CD","0.244","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_wt_MI","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_wt_MIUP_max","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_wt_Money","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_signrank_wt_UP","0.000","02_analysis.R",0,"(not quoted in the text)",NA
+"p_slope_wt_CD","0.209","02_analysis.R",0,"(not quoted in the text)",NA
+"p_slope_wt_MI","0.585","02_analysis.R",0,"(not quoted in the text)",NA
+"p_slope_wt_UP","0.579","02_analysis.R",0,"(not quoted in the text)",NA
+"pct_female","44","02_analysis.R",1,"Procedures","arity choice and for the number of subjects who never used leisure, Kruskal--Wallis tests otherwise. Overall: \rn{pct_female}\% female, mean age \rn{age_mean} (SD \rn{age_"
+"pct_full_time_b2","70","02_analysis.R",1,"Pre-registered analysis","y produce, so a comparison that ignores the baseline is imprecise. In addition, working time is censored---in \rn{pct_full_time_b2}\% of the subject-periods in the bonus b"
+"pct_periods_leisure","37","02_analysis.R",1,"Outcome variables","Subjects used leisure mode in \rn{pct_periods_leisure}\% of the subject-periods and did not"
+"pct_rate_9_135","47","02_analysis.R",1,"Task and payoffs","son, in the baseline block subjects completed \rn{rate90_base} sliders per 90 seconds spent in work mode, and \rn{pct_rate_9_135}\% of the subjects produced at a rate betw"
+"pct_rate_above135","36","02_analysis.R",1,"Task and payoffs","te_9_135}\% of the subjects produced at a rate between the two thresholds (\rn{pct_rate_below9}\% below 9 and \rn{pct_rate_above135}\% above 13.5).\footnote{"
+"pct_rate_below9","17","02_analysis.R",1,"Task and payoffs"," spent in work mode, and \rn{pct_rate_9_135}\% of the subjects produced at a rate between the two thresholds (\rn{pct_rate_below9}\% below 9 and \rn{pct_rate_above135}\% a"
 "pct_up_out_CD","77","02_analysis.R",1,"Output.","nts produced more in the bonus block (\rn{pct_up_out_MI}\% in MI and \rn{pct_up_out_UP}\% in UP), compared to \rn{pct_up_out_CD}\% in CD (Fisher $p\rp{fisher_out_MoneyCD}$"
-"pct_up_out_MI","95","02_analysis.R",1,"Output.","ant after Holm's correction. Nearly all subjects in the monetary treatments produced more in the bonus block (\rn{pct_up_out_MI}\% in MI and \rn{pct_up_out_UP}\% in UP), c"
+"pct_up_out_MI","95","02_analysis.R",1,"Output.","eased their output strongly. Nearly all subjects in the monetary treatments produced more in the bonus block (\rn{pct_up_out_MI}\% in MI and \rn{pct_up_out_UP}\% in UP), c"
+"pct_up_out_Money","94","02_analysis.R",0,"(not quoted in the text)",NA
 "pct_up_out_UP","92","02_analysis.R",1,"Output.","arly all subjects in the monetary treatments produced more in the bonus block (\rn{pct_up_out_MI}\% in MI and \rn{pct_up_out_UP}\% in UP), compared to \rn{pct_up_out_CD}\%"
-"pct_up_wt_CD","41","02_analysis.R",1,"Working time.","bstantially. The median change is \rw{med_wt_CD}, the increase is not significant ($p\rp{wilcox_wt_CD}$), and \rn{pct_up_wt_CD}\% of the subjects increased their working t"
-"pct_up_wt_MI","69","02_analysis.R",1,"Working time.","etary bonuses raised it significantly (Wilcoxon $p\rp{wilcox_wt_MIUP_max}$), and most subjects worked longer: \rn{pct_up_wt_MI}\% under MI and \rn{pct_up_wt_UP}\% under UP"
+"pct_up_wt_CD","41","02_analysis.R",1,"Working time."," treatments worked longer in the bonus block: \rn{pct_up_wt_MI}\% in MI and \rn{pct_up_wt_UP}\% in UP. In CD, \rn{pct_up_wt_CD}\% of the subjects worked longer, the median"
+"pct_up_wt_MI","69","02_analysis.R",1,"Working time.","ng time.} Turning to working time, most subjects in the monetary treatments worked longer in the bonus block: \rn{pct_up_wt_MI}\% in MI and \rn{pct_up_wt_UP}\% in UP. In C"
 "pct_up_wt_Money","64","02_analysis.R",0,"(not quoted in the text)",NA
-"pct_up_wt_UP","59","02_analysis.R",1,"Working time.","ntly (Wilcoxon $p\rp{wilcox_wt_MIUP_max}$), and most subjects worked longer: \rn{pct_up_wt_MI}\% under MI and \rn{pct_up_wt_UP}\% under UP. Under the charity bonus, the me"
-"pct_zero_work","11","02_analysis.R",2,"Outcome variables; Extensive and intensive margins","t. Subjects used leisure mode in \rn{pct_periods_leisure}\% of the subject-periods and did not work at all in \rn{pct_zero_work}\%. As pre-registered, output per working s"
-"prereg_MIUP_pmin","0.62","02_analysis.R",1,"Unpacking the monetary bonus","P and MI are statistically indistinguishable in every specification: in the pre-registered regressions ($p\geq\rn{prereg_MIUP_pmin}$), in the subject-level tests (Mann--Wh"
-"prereg_out_MoneyCD_b","1.1","02_analysis.R",0,"(not quoted in the text)",NA
+"pct_up_wt_UP","59","02_analysis.R",1,"Working time.","ime, most subjects in the monetary treatments worked longer in the bonus block: \rn{pct_up_wt_MI}\% in MI and \rn{pct_up_wt_UP}\% in UP. In CD, \rn{pct_up_wt_CD}\% of the "
+"pct_zero_work","11","02_analysis.R",1,"Outcome variables","Subjects used leisure mode in \rn{pct_periods_leisure}\% of the subject-periods and did not work at all in \rn{pct_zero_work}\%. The pre-registration defines output per"
+"prereg_joint_pmin","0.43","02_analysis.R",1,"Pre-registered analysis"," CD with the average of the two monetary treatments ($p\geq\rn{prereg_pool_pmin}$), nor the joint test ($p\geq\rn{prereg_joint_pmin}$). The estimated difference between th"
+"prereg_MIUP_pmin","0.62","02_analysis.R",1,"The two monetary contracts","ficant difference between UP and MI in any specification: in the regressions of Table~\ref{tab:prereg} ($p\geq\rn{prereg_MIUP_pmin}$), in the subject-level tests (rank-sum"
+"prereg_out_MoneyCD_b","1.07","02_analysis.R",0,"(not quoted in the text)",NA
+"prereg_out_MoneyCD_hi","3.03","02_analysis.R",0,"(not quoted in the text)",NA
+"prereg_out_MoneyCD_lo","-0.89","02_analysis.R",0,"(not quoted in the text)",NA
 "prereg_owt_MoneyCD_b","0.008","02_analysis.R",0,"(not quoted in the text)",NA
-"prereg_pair_pmin","0.19","02_analysis.R",1,"Pre-registered analysis","the bonus treatments is statistically significant (bottom panel): neither the pairwise comparisons (all $p\geq\rn{prereg_pair_pmin}$) nor the comparison of CD with the ave"
-"prereg_pool_pmin","0.23","02_analysis.R",1,"Pre-registered analysis","$p\geq\rn{prereg_pair_pmin}$) nor the comparison of CD with the average of the two monetary treatments ($p\geq\rn{prereg_pool_pmin}$). Thus, the pre-registered analysis do"
-"prereg_wt_CD","7.1","02_analysis.R",1,"Pre-registered analysis","eg_wt_MI} and \rn{prereg_wt_UP} seconds per period ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and CD by \rn{prereg_wt_CD} seconds ($p\rp{prereg_wt_CD}$). All three b"
-"prereg_wt_MI","11.7","02_analysis.R",1,"Pre-registered analysis","eg} presents the pre-registered regressions. Compared to the baseline block, MI and UP raised working time by \rn{prereg_wt_MI} and \rn{prereg_wt_UP} seconds per period ($"
-"prereg_wt_MoneyCD_b","5.8","02_analysis.R",0,"(not quoted in the text)",NA
-"prereg_wt_UP","14.0","02_analysis.R",1,"Pre-registered analysis","egistered regressions. Compared to the baseline block, MI and UP raised working time by \rn{prereg_wt_MI} and \rn{prereg_wt_UP} seconds per period ($p\rp{prereg_wt_MI}$ an"
-"ratio_out","0.64","02_analysis.R",5,"Abstract; Introduction; How much is a donated point worth?; Conclusion","ference in means is smaller and only marginally significant. Point for point, the charity bonus raises output \rn{ratio_out} times as much as the monetary bonuses (90\% co"
-"ratio_out_hi","0.96","02_analysis.R",2,"Abstract; How much is a donated point worth?","es output \rn{ratio_out} times as much as the monetary bonuses (90\% confidence interval \rn{ratio_out_lo} to \rn{ratio_out_hi})---and by less if moving to a second block "
-"ratio_out_lo","0.37","02_analysis.R",2,"Abstract; How much is a donated point worth?","he charity bonus raises output \rn{ratio_out} times as much as the monetary bonuses (90\% confidence interval \rn{ratio_out_lo} to \rn{ratio_out_hi})---and by less if movi"
-"ratio_wt","0.51","02_analysis.R",1,"How much is a donated point worth?","0\% bootstrap confidence interval from \rn{ratio_out_lo} to \rn{ratio_out_hi}. For working time, the ratio is \rn{ratio_wt}."
+"prereg_owt_MoneyCD_hi","0.029","02_analysis.R",0,"(not quoted in the text)",NA
+"prereg_owt_MoneyCD_lo","-0.012","02_analysis.R",0,"(not quoted in the text)",NA
+"prereg_pair_pmin","0.19","02_analysis.R",1,"Pre-registered analysis","rences between the bonus treatments is statistically significant: neither the pairwise comparisons (all $p\geq\rn{prereg_pair_pmin}$), nor the comparison of CD with the av"
+"prereg_pool_pmin","0.23","02_analysis.R",1,"Pre-registered analysis","p\geq\rn{prereg_pair_pmin}$), nor the comparison of CD with the average of the two monetary treatments ($p\geq\rn{prereg_pool_pmin}$), nor the joint test ($p\geq\rn{prereg"
+"prereg_wt_CD","7.1","02_analysis.R",1,"Pre-registered analysis","r period in MI and by \rn{prereg_wt_UP} seconds in UP ($p\rp{prereg_wt_MI}$ and $p\rp{prereg_wt_UP}$), and by \rn{prereg_wt_CD} seconds in CD ($p\rp{prereg_wt_CD}$). Outpu"
+"prereg_wt_MI","11.7","02_analysis.R",1,"Pre-registered analysis","nclude in the planned analysis. Compared to the baseline block, working time in the bonus block was higher by \rn{prereg_wt_MI} seconds per period in MI and by \rn{prereg_"
+"prereg_wt_MoneyCD_b","5.8","02_analysis.R",1,"Pre-registered analysis","oint test ($p\geq\rn{prereg_joint_pmin}$). The estimated difference between the monetary treatments and CD is \rn{prereg_wt_MoneyCD_b} seconds of working time, with a 95\%"
+"prereg_wt_MoneyCD_hi","15.5","02_analysis.R",1,"Pre-registered analysis","ereg_wt_MoneyCD_b} seconds of working time, with a 95\% confidence interval from \rn{prereg_wt_MoneyCD_lo} to \rn{prereg_wt_MoneyCD_hi}. Thus, the pre-registered analysis "
+"prereg_wt_MoneyCD_lo","-3.8","02_analysis.R",1,"Pre-registered analysis","y treatments and CD is \rn{prereg_wt_MoneyCD_b} seconds of working time, with a 95\% confidence interval from \rn{prereg_wt_MoneyCD_lo} to \rn{prereg_wt_MoneyCD_hi}. Thus,"
+"prereg_wt_UP","14.0","02_analysis.R",1,"Pre-registered analysis","seline block, working time in the bonus block was higher by \rn{prereg_wt_MI} seconds per period in MI and by \rn{prereg_wt_UP} seconds in UP ($p\rp{prereg_wt_MI}$ and $p\"
+"ps_out_MICD","65","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_out_MIUP","44","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_out_MoneyCD","67","02_analysis.R",5,"Abstract; Introduction; Output.; Conclusion","nder the monetary contracts (rank-sum test $p\rp{mw_out_MoneyCD}$): a subject under a monetary contract has a \rn{ps_out_MoneyCD}\% probability of a larger increase than a"
+"ps_out_UPCD","69","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_owt_MICD","62","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_owt_MIUP","46","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_owt_MoneyCD","64","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_owt_UPCD","66","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_wt_MICD","63","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_wt_MIUP","48","02_analysis.R",0,"(not quoted in the text)",NA
+"ps_wt_MoneyCD","62","02_analysis.R",1,"Working time.","e two monetary treatments in the rank-based tests (rank-sum $p\rp{mw_wt_MoneyCD}$; probability of superiority \rn{ps_wt_MoneyCD}\%), but the difference in means, \rn{dm_wt"
+"ps_wt_UPCD","62","02_analysis.R",0,"(not quoted in the text)",NA
+"rate90_base","12.7","02_analysis.R",1,"Task and payoffs","rate of 15 points, the threshold falls to 9 sliders. For comparison, in the baseline block subjects completed \rn{rate90_base} sliders per 90 seconds spent in work mode, a"
+"ratio_delta_minus1","0.72","02_analysis.R",1,"Relative magnitude of the observed output changes","fatigue and growing familiarity with paid leisure make a negative block effect plausible---the ratio would be \rn{ratio_delta_minus1}. Second, even without a block effect,"
+"ratio_delta_plus1","0.50","02_analysis.R",1,"Relative magnitude of the observed output changes","but not in the ratio. If the block effect by itself added one slider per period, the ratio net of it would be \rn{ratio_delta_plus1}; if it subtracted one slider---fatigue"
+"ratio_out","0.64","02_analysis.R",1,"Relative magnitude of the observed output changes","erage, output rose by \rn{cd_d_out} sliders per period in CD and by \rn{money_d_out} in MI and UP, a ratio of \rn{ratio_out}. The 95\% bootstrap confidence interval of thi"
+"ratio_out_hi","1.03","02_analysis.R",1,"Relative magnitude of the observed output changes"," ratio of \rn{ratio_out}. The 95\% bootstrap confidence interval of this ratio runs from \rn{ratio_out_lo} to \rn{ratio_out_hi} and includes one (the 90\% interval, from \"
+"ratio_out_hi90","0.95","02_analysis.R",1,"Relative magnitude of the observed output changes"," from \rn{ratio_out_lo} to \rn{ratio_out_hi} and includes one (the 90\% interval, from \rn{ratio_out_lo90} to \rn{ratio_out_hi90}, does not). For working time, the ratio i"
+"ratio_out_lo","0.33","02_analysis.R",1,"Relative magnitude of the observed output changes","_out} in MI and UP, a ratio of \rn{ratio_out}. The 95\% bootstrap confidence interval of this ratio runs from \rn{ratio_out_lo} to \rn{ratio_out_hi} and includes one (the "
+"ratio_out_lo90","0.37","02_analysis.R",1,"Relative magnitude of the observed output changes","rval of this ratio runs from \rn{ratio_out_lo} to \rn{ratio_out_hi} and includes one (the 90\% interval, from \rn{ratio_out_lo90} to \rn{ratio_out_hi90}, does not). For wo"
+"ratio_wt","0.51","02_analysis.R",1,"Relative magnitude of the observed output changes","the 90\% interval, from \rn{ratio_out_lo90} to \rn{ratio_out_hi90}, does not). For working time, the ratio is \rn{ratio_wt}."
 "rest_med_out_CD","1.8","02_analysis.R",0,"(not quoted in the text)",NA
 "rest_med_out_MI","2.7","02_analysis.R",0,"(not quoted in the text)",NA
 "rest_med_out_UP","3.3","02_analysis.R",0,"(not quoted in the text)",NA
-"rest_pct_up_wt_CD","62","02_analysis.R",1,"Working time.","MI}) and UP (\rn{n_norest_UP}; Fisher $p\rp{norest}$). Among the subjects who did rest in the baseline block, \rn{rest_pct_up_wt_CD}\% worked longer under the charity bonu"
-"rest_pct_up_wt_MI","82","02_analysis.R",1,"Working time.","o did rest in the baseline block, \rn{rest_pct_up_wt_CD}\% worked longer under the charity bonus, compared to \rn{rest_pct_up_wt_MI}\% under each monetary bonus (Fisher $p"
+"rest_pct_up_wt_CD","62","02_analysis.R",1,"The 90-second ceiling."," subjects who worked longer is, therefore, mechanical. Among the subjects who did rest in the baseline block, \rn{rest_pct_up_wt_CD}\% worked longer in CD, compared to \rn"
+"rest_pct_up_wt_MI","82","02_analysis.R",1,"The 90-second ceiling.","ng the subjects who did rest in the baseline block, \rn{rest_pct_up_wt_CD}\% worked longer in CD, compared to \rn{rest_pct_up_wt_MI}\% in each monetary treatment (Fisher $"
 "rest_pct_up_wt_UP","82","02_analysis.R",0,"(not quoted in the text)",NA
-"robust_MIUP_pmin","0.26","02_analysis.R",1,"Unpacking the monetary bonus","t_MIUP}$ for working time and $p\rp{mw_out_MIUP}$ for output), and in the robustness regressions below ($p\geq\rn{robust_MIUP_pmin}$). If anything, the point estimates for"
+"robust_MIUP_pmin","0.22","02_analysis.R",1,"The two monetary contracts","for working time and $p\rp{mw_out_MIUP}$ for output), and in the regressions of Table~\ref{tab:robust} ($p\geq\rn{robust_MIUP_pmin}$). The estimates are imprecise, however"
 "session_max","21","02_analysis.R",1,"Procedures","ory of Ben-Gurion University of the Negev in March 2023, in \rw{n_sessions} sessions with \rn{session_min} to \rn{session_max} subjects each. Subjects were students from a"
 "session_min","6","02_analysis.R",1,"Procedures","al Economics Laboratory of Ben-Gurion University of the Negev in March 2023, in \rw{n_sessions} sessions with \rn{session_min} to \rn{session_max} subjects each. Subjects "
+"slope_wt_base","-2.54","02_analysis.R",1,"Robustness","a specification with treatment-by-period interactions. The trend in working time within the baseline block is \rn{slope_wt_base} seconds per period. Within the bonus block"
+"slope_wt_CD","-0.47","02_analysis.R",1,"Robustness","s per period. Within the bonus block, the estimated trends are small (\rn{slope_wt_MI}, \rn{slope_wt_UP}, and \rn{slope_wt_CD} seconds per period in MI, UP, and CD) and no"
+"slope_wt_MI","-0.20","02_analysis.R",1,"Robustness","eline block is \rn{slope_wt_base} seconds per period. Within the bonus block, the estimated trends are small (\rn{slope_wt_MI}, \rn{slope_wt_UP}, and \rn{slope_wt_CD} seco"
+"slope_wt_pmin","0.21","02_analysis.R",1,"Robustness",", and \rn{slope_wt_CD} seconds per period in MI, UP, and CD) and not significantly different from zero ($p\geq\rn{slope_wt_pmin}$)."
+"slope_wt_UP","0.17","02_analysis.R",1,"Robustness","{slope_wt_base} seconds per period. Within the bonus block, the estimated trends are small (\rn{slope_wt_MI}, \rn{slope_wt_UP}, and \rn{slope_wt_CD} seconds per period in "
+"upmi_out_b2","-0.55","02_analysis.R",1,"The two monetary contracts","idence interval from \rn{upmi_wt_b2_lo} to \rn{upmi_wt_b2_hi}), and the difference between them in output was \rn{upmi_out_b2} sliders (from \rn{upmi_out_b2_lo} to \rn{upm"
+"upmi_out_b2_hi","1.65","02_analysis.R",1,"The two monetary contracts","_b2_hi}), and the difference between them in output was \rn{upmi_out_b2} sliders (from \rn{upmi_out_b2_lo} to \rn{upmi_out_b2_hi}). In terms of changes from the baseline b"
+"upmi_out_b2_lo","-2.76","02_analysis.R",1,"The two monetary contracts","t_b2_lo} to \rn{upmi_wt_b2_hi}), and the difference between them in output was \rn{upmi_out_b2} sliders (from \rn{upmi_out_b2_lo} to \rn{upmi_out_b2_hi}). In terms of chan"
+"upmi_out_d","0.92","02_analysis.R",1,"The two monetary contracts"," by \rn{upmi_wt_d} seconds more in UP than in MI (from \rn{upmi_wt_d_lo} to \rn{upmi_wt_d_hi}), and output by \rn{upmi_out_d} sliders more (from \rn{upmi_out_d_lo} to \rn{"
+"upmi_out_d_hi","2.52","02_analysis.R",1,"The two monetary contracts","n{upmi_wt_d_lo} to \rn{upmi_wt_d_hi}), and output by \rn{upmi_out_d} sliders more (from \rn{upmi_out_d_lo} to \rn{upmi_out_d_hi}). These intervals include differences that"
+"upmi_out_d_lo","-0.68","02_analysis.R",1,"The two monetary contracts","UP than in MI (from \rn{upmi_wt_d_lo} to \rn{upmi_wt_d_hi}), and output by \rn{upmi_out_d} sliders more (from \rn{upmi_out_d_lo} to \rn{upmi_out_d_hi}). These intervals in"
+"upmi_owt_b2","-0.006","02_analysis.R",0,"(not quoted in the text)",NA
+"upmi_owt_b2_hi","0.018","02_analysis.R",0,"(not quoted in the text)",NA
+"upmi_owt_b2_lo","-0.030","02_analysis.R",0,"(not quoted in the text)",NA
+"upmi_owt_d","0.008","02_analysis.R",0,"(not quoted in the text)",NA
+"upmi_owt_d_hi","0.025","02_analysis.R",0,"(not quoted in the text)",NA
+"upmi_owt_d_lo","-0.010","02_analysis.R",0,"(not quoted in the text)",NA
+"upmi_wt_b2","2.3","02_analysis.R",1,"The two monetary contracts","p\geq\rn{robust_MIUP_pmin}$). The estimates are imprecise, however. In the bonus block, subjects in UP worked \rn{upmi_wt_b2} seconds more than subjects in MI (95\% confid"
+"upmi_wt_b2_hi","12.1","02_analysis.R",1,"The two monetary contracts"," worked \rn{upmi_wt_b2} seconds more than subjects in MI (95\% confidence interval from \rn{upmi_wt_b2_lo} to \rn{upmi_wt_b2_hi}), and the difference between them in outpu"
+"upmi_wt_b2_lo","-7.5","02_analysis.R",1,"The two monetary contracts"," block, subjects in UP worked \rn{upmi_wt_b2} seconds more than subjects in MI (95\% confidence interval from \rn{upmi_wt_b2_lo} to \rn{upmi_wt_b2_hi}), and the difference"
+"upmi_wt_d","5.5","02_analysis.R",1,"The two monetary contracts","rn{upmi_out_b2_lo} to \rn{upmi_out_b2_hi}). In terms of changes from the baseline block, working time rose by \rn{upmi_wt_d} seconds more in UP than in MI (from \rn{upmi_w"
+"upmi_wt_d_hi","16.7","02_analysis.R",1,"The two monetary contracts"," baseline block, working time rose by \rn{upmi_wt_d} seconds more in UP than in MI (from \rn{upmi_wt_d_lo} to \rn{upmi_wt_d_hi}), and output by \rn{upmi_out_d} sliders mor"
+"upmi_wt_d_lo","-5.7","02_analysis.R",1,"The two monetary contracts","s of changes from the baseline block, working time rose by \rn{upmi_wt_d} seconds more in UP than in MI (from \rn{upmi_wt_d_lo} to \rn{upmi_wt_d_hi}), and output by \rn{up"
 "wt_b1","67.1","02_analysis.R",1,"Overview","_CD} seconds per period and completed \rn{out_b2_MI}, \rn{out_b2_UP}, and \rn{out_b2_CD} sliders, compared to \rn{wt_b1} seconds and \rn{out_b1} sliders in the baseline bl"
-"wt_b2_CD","74.1","02_analysis.R",1,"Overview"," pattern. In the second block, subjects in MI, UP, and CD worked on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per period and completed \rn{out_b2_MI}"
-"wt_b2_MI","78.8","02_analysis.R",1,"Overview","g periods. Output follows the same pattern. In the second block, subjects in MI, UP, and CD worked on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per p"
-"wt_b2_UP","81.1","02_analysis.R",1,"Overview","ut follows the same pattern. In the second block, subjects in MI, UP, and CD worked on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per period and compl"
+"wt_b2_CD","74.1","02_analysis.R",1,"Overview","e pattern. In the bonus block, subjects in MI, UP, and CD worked on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per period and completed \rn{out_b2_MI}"
+"wt_b2_MI","78.8","02_analysis.R",1,"Overview","ng periods. Output follows the same pattern. In the bonus block, subjects in MI, UP, and CD worked on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per p"
+"wt_b2_UP","81.1","02_analysis.R",1,"Overview","put follows the same pattern. In the bonus block, subjects in MI, UP, and CD worked on average \rn{wt_b2_MI}, \rn{wt_b2_UP}, and \rn{wt_b2_CD} seconds per period and compl"
 "wt_base_p1","81","02_analysis.R",1,"Overview","g:periods} depicts the mean working time and output per period. In the baseline block, working time fell from \rn{wt_base_p1} seconds in the first period to \rn{wt_base_p8"
-"wt_base_p8","60","02_analysis.R",1,"Overview","tput per period. In the baseline block, working time fell from \rn{wt_base_p1} seconds in the first period to \rn{wt_base_p8} seconds by the eighth period, as subjects lea"
+"wt_base_p8","60","02_analysis.R",1,"Overview","tput per period. In the baseline block, working time fell from \rn{wt_base_p1} seconds in the first period to \rn{wt_base_p8} seconds by the eighth period. Working time wa"

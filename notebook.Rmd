@@ -64,35 +64,37 @@ show_csv("table1_balance")
 
 ```{r fig1, out.width="90%"}
 show_fig("fig1_effort_by_period")
-show_csv("table2_descriptives")
+show_csv("descriptives_by_cell")
 ```
 
 # 4. Pre-registered analysis (Table 2 of the paper)
 
 ```{r prereg}
-show_csv("table3_preregistered")
+show_csv("table2_preregistered")
 ```
 
-# 5. Subject-level changes (Table 3 and Figure 2 of the paper)
+# 5. Subject-level changes (Tables 3 and A3, Figures 2 and 3 of the paper)
 
 ```{r subject, out.width="90%"}
 show_fig("fig2_subject_changes")
-show_csv("table4a_within_group_changes")
-show_csv("table4b_between_group_tests")
+show_csv("table3a_within_group_changes")
+show_csv("table3b_between_group_tests")
+show_fig("fig3_ecdf_changes")
 ```
 
-# 6. Ceiling, margins and the value of a donated point (Sections 5.3 to 5.5, Table A2)
+# 6. Ceiling, relative magnitude, working time and production rate (Sections 5.3 to 5.5, Table A2)
 
 ```{r extra}
 show_csv("tableA2_rested_subjects")
-show_numbers("worth|margins")
+show_csv("decomposition_output_change")
+show_numbers("magnitude|production rate|ceiling")
 ```
 
 # 7. Robustness (Table 4 and Table A1 of the paper)
 
 ```{r robust}
-show_csv("table5_robustness_regressions")
-show_csv("tableA1_draft_interaction_spec")
+show_csv("table4_robustness_regressions")
+show_csv("tableA1_period_interactions")
 read.csv(P("output", "check_against_stata.csv"))
 ```
 

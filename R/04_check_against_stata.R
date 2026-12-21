@@ -8,8 +8,8 @@
 
 source(file.path(Sys.getenv("REPLICATION_ROOT", unset = getwd()), "R", "00_setup.R"))
 tab <- P("output", "tables")
-a <- read.csv(file.path(tab, "tableA1_draft_interaction_spec.csv"))
-r <- read.csv(file.path(tab, "table5_robustness_regressions.csv"))
+a <- read.csv(file.path(tab, "tableA1_period_interactions.csv"))
+r <- read.csv(file.path(tab, "table4_robustness_regressions.csv"))
 pick <- function(df, y, t, col) df[df$outcome == y & df$term == t, col]
 
 stata <- data.frame(

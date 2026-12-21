@@ -1,0 +1,24 @@
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Bonus block, baseline control} & \multicolumn{3}{c}{Difference-in-differences} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & Time & Sliders & Sliders/s & Time & Sliders & Sliders/s \\
+ & (1) & (2) & (3) & (4) & (5) & (6) \\
+\midrule
+MI minus CD & $4.17$ & $0.93$ & $0.0081$ & $3.69$ & $0.82$ & $0.0069$ \\
+ & (4.12) & (0.69) & (0.0080) & (4.94) & (0.74) & (0.0087) \\
+UP minus CD & $8.12^{*}$ & $1.53^{**}$ & $0.0120$ & $9.18^{*}$ & $1.74^{**}$ & $0.0144$ \\
+ & (4.23) & (0.72) & (0.0081) & (5.40) & (0.80) & (0.0093) \\
+MI and UP together minus CD$^{\dagger}$ & $6.14$ & $1.23^{**}$ & $0.0100$ & $6.44$ & $1.28^{*}$ & $0.0106$ \\
+ & (3.71) & (0.62) & (0.0071) & (4.56) & (0.68) & (0.0080) \\
+\quad 95\% confidence interval & [$-$1.2, 13.5] & [0.01, 2.45] & [$-$0.004, 0.024] & [$-$2.6, 15.5] & [$-$0.06, 2.62] & [$-$0.005, 0.026] \\
+Baseline-block mean & $0.52^{***}$ & $0.78^{***}$ & $0.7308^{***}$ & & & \\
+ & (0.09) & (0.08) & (0.0828) & & & \\
+\midrule
+$p$-value MI $=$ UP & 0.306 & 0.388 & 0.619 & 0.268 & 0.216 & 0.373 \\
+Period within block & Linear & Linear & Linear & FE & FE & FE \\
+Subject fixed effects & No & No & No & Yes & Yes & Yes \\
+Session fixed effects & Yes & Yes & Yes & $\times$ block & $\times$ block & $\times$ block \\
+Observations & 1170 & 1170 & 1170 & 2340 & 2340 & 2340 \\
+\bottomrule
+\end{tabular}
